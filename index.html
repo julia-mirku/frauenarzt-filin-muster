@@ -500,15 +500,12 @@ p,li,blockquote,.lead,.geb-q,.head p,.fact p,.route p{text-wrap:pretty}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important;scroll-behavior:auto!important}}
 
 /* v16: hero photo as a faint backdrop, 360° only in the tour block */
-.hero{position:relative;isolation:isolate;overflow:hidden;padding:92px 0 104px}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:48px 0 64px}
 .hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:.42}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(240,244,243,.94) 0%,rgba(240,244,243,.86) 42%,rgba(240,244,243,.55) 100%),linear-gradient(180deg,rgba(240,244,243,0) 62%,var(--paper) 100%)}
-.hero .wrap{display:block}
-.hero-txt{max-width:640px}
-.hero-txt .lead{max-width:34ch}
-@media (max-width:900px){.hero{padding:56px 0 64px}.hero-bg img{object-position:62% 40%}.hero-bg::after{background:linear-gradient(180deg,rgba(240,244,243,.8) 0%,rgba(240,244,243,.9) 55%,var(--paper) 100%)}}
-@media (max-width:600px){.hero{padding:40px 0 52px}}
+@media (max-width:900px){.hero{padding:24px 0 56px}.hero-bg img{object-position:62% 40%}.hero-bg::after{background:linear-gradient(180deg,rgba(240,244,243,.8) 0%,rgba(240,244,243,.9) 55%,var(--paper) 100%)}}
+@media (max-width:600px){.hero{padding:20px 0 44px}}
 
 /* v16: no running numbers on blocks */
 .opt .n{display:none}
@@ -544,10 +541,10 @@ body{background:var(--paper)}
 /* v16: contact compact, one type size, footer as a card */
 .k-h{margin-bottom:26px}
 .contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:stretch}
-.ccard,.fcard{background:var(--paper-hi);border:1px solid var(--rule);border-radius:var(--r);padding:28px 30px;box-shadow:0 1px 0 rgba(24,38,46,.04)}
+.ccard,.fcard{background:var(--paper-hi);border:1px solid var(--rule);border-radius:var(--r);padding:32px 32px;box-shadow:0 1px 0 rgba(24,38,46,.04)}
 .ccard{display:flex;flex-direction:column}
 .contact .cblock{display:grid;gap:0;flex:none;align-content:start}
-.contact .cblock > div{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;padding:15px 0;border-top:1px solid var(--rule)}
+.contact .cblock > div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:18px 0;border-top:1px solid var(--rule)}
 .contact .cblock > div:first-child{border-top:0;padding-top:2px}
 .contact .cblock div b{margin:0;font-size:14px}
 .contact .cblock div a,.contact .cblock div p{font:400 1.18rem/1.35 var(--font-display);color:var(--ink);overflow-wrap:anywhere}
@@ -556,7 +553,7 @@ body{background:var(--paper)}
 .fcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-content:start}
 .fcard input,.fcard textarea{background:var(--paper)}
 .fcard input:focus,.fcard textarea:focus{background:#fff}
-.fcard textarea{min-height:112px}
+.fcard textarea{min-height:150px}
 @media (max-width:900px){.contact{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.ccard,.fcard{padding:20px 18px}.fcard{grid-template-columns:minmax(0,1fr)}.ccta .btn{flex:1 1 100%}}
 
@@ -572,6 +569,50 @@ footer .legal{border-top-color:rgba(220,229,225,.25);margin-top:4px;color:#c9d6d
 footer :focus-visible{outline-color:#fff}
 @media (max-width:1060px){footer > .wrap{margin:0 24px}}
 @media (max-width:600px){footer > .wrap{margin:0 16px;padding:26px 20px 6px}}
+
+/* v17: hero photo back (no 360 circle), soft caption shade */
+.stage::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(15,26,32,0) 50%,var(--veil) 100%)}
+.stage-cap{z-index:3}
+
+/* v17: header in a mid green between dark and light */
+.hdr{background:rgba(94,125,118,.97);border-bottom-color:#55726b}
+.hdr .mark b{color:#fff}
+.hdr .mark span{color:#e1ebe7}
+.hdr .nav a{color:#fff}
+.hdr .nav a:hover{background:rgba(255,255,255,.16);color:#fff}
+.hdr .lang{border-color:rgba(255,255,255,.4)}
+.hdr .lang button{color:#eef4f2}
+.hdr .lang button:hover{background:rgba(255,255,255,.16);color:#fff}
+.hdr .lang button[aria-pressed="true"]{background:#fff;color:var(--accent)}
+.hdr .menu-btn{color:#fff;border-color:rgba(255,255,255,.45)}
+.hdr .menu-btn:hover{background:rgba(255,255,255,.16)}
+.hdr .btn-sm.btn-main{background:var(--accent);color:#fff}
+.hdr .btn-sm.btn-main:hover{background:#24403b}
+.hdr :focus-visible{outline-color:#fff}
+@media (max-width:1280px){
+  .hdr .nav.open{background:#5e7d76;border-bottom-color:#55726b}
+  .hdr .nav.open a{border-bottom-color:rgba(255,255,255,.2)}
+}
+
+/* v17: 360° tour promoted above the room photos, on the right */
+.head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px 40px;margin-bottom:44px}
+.head-row .head{margin-bottom:0}
+.tour-btn{flex:none;min-height:64px;padding:0 26px 0 10px;gap:14px;background:var(--accent);color:#fff;font-size:17px;border-radius:999px;box-shadow:0 14px 30px -16px rgba(24,38,46,.55)}
+.tour-btn .tb-disc{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--accent);font:400 1rem/1 var(--font-display);transition:transform .35s var(--ease)}
+.tour-btn:hover{background:var(--accent-hi);transform:translateY(-2px);box-shadow:0 18px 34px -16px rgba(24,38,46,.6)}
+.tour-btn:hover .tb-disc{transform:rotate(-20deg) scale(1.06)}
+@media (max-width:900px){.head-row{flex-direction:column;align-items:flex-start;margin-bottom:32px}}
+
+/* v17: a little more colour */
+#termin{background:linear-gradient(180deg,var(--paper) 0,#e9f0ec 45%,var(--paper) 100%)}
+#leistungen{background:linear-gradient(180deg,var(--paper) 0,#dfeae5 140px,#dfeae5 100%)}
+#geburt{background:linear-gradient(180deg,#dfeae5 0,#dfeae5 55%,var(--paper) 100%)}
+#dr-filin{background:linear-gradient(180deg,var(--paper) 0,#e1ebe6 160px,#e1ebe6 100%)}
+#team{background:linear-gradient(180deg,#e1ebe6 0,#e1ebe6 40%,var(--paper) 100%)}
+.geb-list li,.fact,.name,.answer,.panel,.ccard,.fcard{border-top:3px solid #9bb8b0}
+.geb-list b,.fact strong,.name b{color:#2f5a52}
+.opt[aria-selected="true"]{background:#3d6159;border-color:#3d6159}
+.hero-facts strong{color:#2f5a52}
 </style>
 </head>
 <body>
@@ -626,6 +667,10 @@ footer :focus-visible{outline-color:#fff}
         <div><span class="de">Sprechstunden</span><span class="en">Consulting hours</span><span class="ru">Часы приёма</span><span class="uk">Години прийому</span><strong><span class="de">Mo–Fr, 8–17&nbsp;Uhr</span><span class="en">Mon–Fri, 8 am–5&nbsp;pm</span><span class="ru">Пн–Пт, 8–17&nbsp;ч</span><span class="uk">Пн–Пт, 8–17&nbsp;год</span></strong></div>
         <div><span class="de">Sprachen</span><span class="en">Languages</span><span class="ru">Языки</span><span class="uk">Мови</span><strong><span class="de">Deutsch, Ukrainisch,&nbsp;Russisch</span><span class="en">German, Ukrainian,&nbsp;Russian</span><span class="ru">Немецкий, украинский,&nbsp;русский</span><span class="uk">Німецька, українська,&nbsp;російська</span></strong></div>
       </div>
+    </div>
+    <div class="stage" id="stage">
+      <img src="img/warteraum_1600.webp" srcset="img/warteraum_800.webp 800w, img/warteraum_1600.webp 1600w" sizes="(max-width:900px) 100vw, 62vw" width="1600" height="875" alt="Heller Warteraum der Praxis mit Panoramafenstern über St. Gallen" data-alt="wait">
+      <div class="stage-cap"><strong><span class="de">Sehen Sie sich in der Praxis&nbsp;um</span><span class="en">Look around the&nbsp;practice</span><span class="ru">Осмотритесь в&nbsp;практике</span><span class="uk">Огляньте&nbsp;практику</span></strong><span class="de">Warteraum im 4.&nbsp;Obergeschoss</span><span class="en">Waiting room on the 4th&nbsp;floor</span><span class="ru">Зал ожидания на 4-м&nbsp;этаже</span><span class="uk">Зала очікування на 4-му&nbsp;поверсі</span></div>
     </div>
   </div>
 </section>
@@ -795,9 +840,12 @@ footer :focus-visible{outline-color:#fff}
 
 <section id="rundgang" aria-labelledby="r-h">
   <div class="wrap">
+    <div class="head-row">
     <div class="head">
       <h2 id="r-h"><span class="de">Die Praxis im 4.&nbsp;Obergeschoss</span><span class="en">The practice on the 4th&nbsp;floor</span><span class="ru">Практика на 4-м&nbsp;этаже</span><span class="uk">Практика на 4-му&nbsp;поверсі</span></h2>
       <p><span class="de">Viel Licht, grosse Fenster, Blick über die Stadt.<br>Ein Klick auf ein Bild öffnet den&nbsp;360°-Rundgang.</span><span class="en">Lots of light, large windows, a view over the city.<br>Select a photo to open the 360°&nbsp;tour.</span><span class="ru">Много света, большие окна, вид на город.<br>Нажмите на фото, чтобы открыть&nbsp;360°-тур.</span><span class="uk">Багато світла, великі вікна, вид на місто.<br>Натисніть на фото, щоб відкрити&nbsp;360°-тур.</span></p>
+    </div>
+    <button class="btn tour-btn" type="button" data-tour><span class="tb-disc" aria-hidden="true">360°</span><span class="de">360°-Rundgang öffnen</span><span class="en">Open the 360°&nbsp;tour</span><span class="ru">Открыть 360°-тур</span><span class="uk">Відкрити 360°-тур</span></button>
     </div>
     <div class="rooms">
       <button class="room" type="button" data-tour>
@@ -812,9 +860,6 @@ footer :focus-visible{outline-color:#fff}
         <img src="img/untersuchung_800.webp" srcset="img/untersuchung_800.webp 800w, img/untersuchung_1600.webp 1600w" sizes="(max-width:900px) 100vw, 33vw" width="800" height="370" loading="lazy" alt="Untersuchungszimmer mit Liege und grossem Fenster" data-alt="exam">
         <span class="cap"><span class="de">Untersuchungszimmer</span><span class="en">Examination room</span><span class="ru">Смотровой кабинет</span><span class="uk">Оглядовий кабінет</span><i>360°</i></span>
       </button>
-    </div>
-    <div class="tour-cta">
-      <button class="btn btn-main" type="button" data-tour><span class="de">360°-Rundgang öffnen</span><span class="en">Open the 360°&nbsp;tour</span><span class="ru">Открыть 360°-тур</span><span class="uk">Відкрити 360°-тур</span></button>
     </div>
   </div>
 </section>

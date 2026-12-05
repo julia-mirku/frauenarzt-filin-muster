@@ -262,6 +262,33 @@ dialog::backdrop{background:rgba(12,20,25,.72)}
 dialog .stage-bar{display:flex;position:static}
 dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 
+/* equal endings: side-by-side columns start and end on one line */
+@media (min-width:901px){
+  .hero .wrap{align-items:stretch}
+  .hero-txt{justify-content:flex-start}
+  .hero-facts{margin-top:auto}
+  .phases{align-items:stretch}
+  .phases > div:last-child{display:flex;flex-direction:column}
+  .panel{position:static;flex:1}
+  .geb{align-items:stretch}
+  .geb-txt{align-content:space-between}
+  .dr{align-items:stretch}
+  .dr > div:first-child{display:flex;flex-direction:column}
+  .dr blockquote{margin-top:auto}
+  .dr > div:first-child .card-dr{margin-bottom:28px}
+  .team{align-items:stretch}
+  .names{align-items:stretch}
+  .contact{align-items:stretch}
+  .contact > div:first-child{display:flex;flex-direction:column}
+  .cblock{flex:1;align-content:space-between}
+  .cv ol{display:flex;flex-direction:column}
+  .dr > div:last-child{display:flex;flex-direction:column}
+  .facts{flex:1}
+  .way .btn-line{margin-top:auto}
+  .routes{margin-bottom:22px}
+  .cv li{flex:1;align-content:start}
+}
+
 /* responsive */
 @media (max-width:1060px){.nav{display:none}.menu-btn{display:inline-block}
   .nav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--rule);padding:10px 24px 18px}

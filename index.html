@@ -233,7 +233,7 @@ blockquote{margin:28px 0 0;padding:0 0 0 22px;border-left:4px solid var(--accent
 .route p{font-size:15.5px}
 .map{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--sage);box-shadow:0 0 0 8px var(--sage),var(--shadow)}
 .lmap{position:absolute;inset:0;background:#f4f6f1;font:inherit}
-.lmap .leaflet-tile-pane{filter:sepia(.18) hue-rotate(28deg) saturate(1.15) brightness(1.01)}
+.lmap .leaflet-tile-pane{filter:grayscale(.9) sepia(.22) hue-rotate(38deg) saturate(1.6) brightness(1.07) contrast(.86)}
 .lmap .leaflet-control-zoom{border:0;box-shadow:var(--shadow);border-radius:var(--r);overflow:hidden}
 .lmap .leaflet-control-zoom a{color:var(--ink);font:500 18px/30px var(--font-body);width:32px;height:32px;transition:background-color .2s}
 .lmap .leaflet-control-zoom a:hover{background:var(--accent)}
@@ -809,7 +809,7 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
   if(!window.L)return;
   var pos=[47.44156,9.41873];
   var m=L.map('lmap',{center:[47.4413,9.4183],zoom:16,scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false,attributionControl:true,zoomControl:true});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> © <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'}).addTo(m);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(m);
   m.attributionControl.setPrefix(false);
   var fl={de:'4. Obergeschoss',en:'4th floor',ru:'4-й этаж'};
   function icon(){var l=document.documentElement.classList.contains('en')?'en':(document.documentElement.classList.contains('ru')?'ru':'de');return L.divIcon({className:'',iconSize:[0,0],html:'<div class="fpin"><i></i><b>Dr. med. Svitlana Filin<small>Schuppisstrasse 10, '+fl[l]+'</small></b></div>'})}

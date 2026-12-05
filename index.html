@@ -7,18 +7,19 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Frauenarztpraxis Dr. med. Svitlana Filin, St. Gallen</title>
 <meta name="description" content="Frauenarztpraxis Dr. med. Svitlana Filin in St. Gallen: Vorsorge, Schwangerschaft, Kinderwunsch, Wechseljahre und operative Gynäkologie.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/warteraum_1600.webp">
 <style>
-/* hallmark: custom (studio-derived) · genre editorial · job book · signature: the practice's own rooms with the panorama view, opening into their 360° tour · deal: manual (no node) */
+/* hallmark: custom (studio-derived) · genre editorial · job book · signature: the practice's own 360° tour started right in the first screen · deal: manual (no node) */
 /* critique: one citron signal taken from the building's window frames, cool paper, serif heads; every fact from the practice's current site */
+@font-face{font-family:"Geist";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/Geist-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Geist";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/Geist-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Hedvig Letters Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/HedvigLettersSerif-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Hedvig Letters Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/HedvigLettersSerif-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
 :root{
   --paper:#f5f7f7; --paper-2:#ecf0f0; --paper-hi:#ffffff;
   --ink:#18262e; --ink-2:#384a53; --muted:#5b6b73; --rule:#d3dcdf;
   --accent:#dbe46c; --accent-hi:#e6ed93; --accent-ink:#18262e;
-  --focus:#1f5fa8; --shade:rgba(24,38,46,.55);
+  --focus:#1f5fa8; --veil:rgba(15,26,32,.38); --on-dark:#d7e0e3; --on-dark-2:#c4d0d4;
   --font-display:"Hedvig Letters Serif",ui-serif,Georgia,serif;
   --font-body:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --r:4px; --wrap:1180px; --ease:cubic-bezier(.2,.7,.2,1);
@@ -32,39 +33,39 @@ img{display:block;max-width:100%;height:auto}
 a{color:var(--ink);text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
 a:hover{text-decoration-color:var(--ink)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px;transition:none}
-h1,h2,h3{font-family:var(--font-display);font-weight:400;color:var(--ink);letter-spacing:-.02em;line-height:1.04;margin:0;overflow-wrap:break-word;min-width:0;font-optical-sizing:auto}
-h1{font-size:clamp(2.4rem,4.4vw,4.1rem);hyphens:manual}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;color:var(--ink);letter-spacing:-.02em;line-height:1.04;margin:0;min-width:0;font-optical-sizing:auto}
+h1{font-size:clamp(2.4rem,4.2vw,3.9rem);hyphens:manual}
 h2{font-size:clamp(2rem,3.6vw,3.1rem)}
 h3{font-size:1.55rem;letter-spacing:-.01em}
 p{margin:0}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
 html:not(.en) .en{display:none!important}
 html.en .de{display:none!important}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* draft band */
-.band{background:var(--ink);color:#dfe7ea;font-size:14px;line-height:1.45;padding:9px 24px;text-align:center;cursor:pointer}
+.band{background:var(--ink);color:var(--on-dark);font-size:14px;line-height:1.45;padding:9px 24px;text-align:center}
 .band b{color:#fff;font-weight:600}
 .band a{color:#fff;text-decoration-color:var(--accent)}
 
 /* header */
-.hdr{position:sticky;top:0;z-index:50;background:rgba(245,247,247,.92);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--rule);transition:transform .45s var(--ease)}
+.hdr{position:sticky;top:0;z-index:50;background:rgba(245,247,247,.94);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--rule);transition:transform .45s var(--ease)}
 .hdr.up{transform:translateY(-100%)}
-.hdr .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
-.mark{display:flex;flex-direction:column;text-decoration:none;line-height:1.1;margin-right:auto}
-.mark b{font:400 1.32rem/1.05 var(--font-display);color:var(--ink);letter-spacing:-.01em}
-.mark span{font-size:13px;color:var(--muted)}
+.hdr .wrap{display:flex;align-items:center;gap:22px;min-height:72px;position:relative}
+.mark{display:flex;flex-direction:column;text-decoration:none;line-height:1.1;margin-right:auto;min-width:0}
+.mark b{font:400 1.32rem/1.05 var(--font-display);color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
+.mark span{font-size:13px;color:var(--muted);white-space:nowrap}
 .nav{display:flex;gap:4px}
 .nav a{font-size:15px;font-weight:500;color:var(--ink-2);text-decoration:none;padding:8px 10px;border-radius:var(--r);transition:background-color .2s,color .2s}
 .nav a:hover{background:var(--paper-2);color:var(--ink)}
-.lang{display:flex;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.lang{display:flex;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;flex:none}
 .lang button{font:500 13px/1 var(--font-body);color:var(--muted);background:transparent;border:0;padding:9px 10px;cursor:pointer;transition:background-color .2s,color .2s}
 .lang button:hover{color:var(--ink);background:var(--paper-2)}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.menu-btn{display:none;font:500 15px var(--font-body);background:transparent;border:1px solid var(--rule);border-radius:var(--r);padding:10px 12px;color:var(--ink);cursor:pointer}
+.menu-btn{display:none;flex:none;font:500 15px var(--font-body);background:transparent;border:1px solid var(--rule);border-radius:var(--r);padding:10px 12px;color:var(--ink);cursor:pointer;transition:background-color .2s}
+.menu-btn:hover{background:var(--paper-2)}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:var(--r);font:600 16px/1 var(--font-body);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease),background-color .2s,box-shadow .2s,border-color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:var(--r);font:600 16px/1 var(--font-body);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease),background-color .2s,box-shadow .2s,border-color .2s,color .2s}
 .btn-main{background:var(--accent);color:var(--accent-ink);box-shadow:inset 0 0 0 1px rgba(24,38,46,.12)}
 .btn-main:hover{background:var(--accent-hi);transform:translateY(-2px);box-shadow:inset 0 0 0 1px rgba(24,38,46,.2),0 10px 22px -12px rgba(24,38,46,.45)}
 .btn-main:active{transform:translateY(0)}
@@ -74,22 +75,34 @@ html.en .de{display:none!important}
 .btn svg{width:18px;height:18px;flex:none}
 
 /* hero */
-.hero{padding:44px 0 72px;background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);gap:52px;align-items:center}
+.hero{padding:40px 0 72px;background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,15fr);gap:48px;align-items:center}
 .hero-txt{display:flex;flex-direction:column;gap:22px}
-.hero-txt .lead{font-size:1.2rem;color:var(--ink-2);max-width:30ch}
+.hero-txt .lead{font-size:1.18rem;color:var(--ink-2);max-width:30ch}
 .hero-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .hero-facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:10px;font-size:15px;color:var(--muted)}
 .hero-facts strong{display:block;color:var(--ink);font-weight:600;font-size:16px}
-.hero-facts a{text-decoration:none}
-.hero-facts a:hover strong{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px}
-.hero-ph{position:relative;margin:0}
-.hero-ph img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 60%;border-radius:var(--r);box-shadow:var(--shadow)}
-.hero-ph figcaption{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.92);color:var(--ink);font-size:14px;font-weight:500;padding:8px 12px;border-radius:var(--r)}
-.hero-ph button{all:unset;cursor:pointer;display:block;border-radius:var(--r)}
-.hero-ph button img{transition:transform .5s var(--ease)}
-.hero-ph button:hover img{transform:scale(1.012)}
-.hero-ph button:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+
+.stage{position:relative;border-radius:var(--r);overflow:hidden;background:#0f1a20;box-shadow:var(--shadow);aspect-ratio:16/11}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.stage-start{all:unset;position:absolute;inset:0;z-index:2;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.stage-start::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,32,0) 45%,var(--veil) 100%)}
+.stage:hover img{transform:scale(1.02)}
+.disc{position:relative;width:132px;height:132px;border-radius:50%;background:rgba(255,255,255,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--ink);box-shadow:0 18px 40px -16px rgba(0,0,0,.55);transition:transform .25s var(--ease),background-color .2s}
+.disc b{font:400 2.2rem/1 var(--font-display)}
+.disc > span{font:500 13px/1.2 var(--font-body);text-align:center}
+.stage-start:hover .disc{transform:scale(1.06);background:var(--accent)}
+.stage-start:focus-visible .disc{outline:3px solid var(--focus);outline-offset:4px}
+.stage-cap{position:absolute;z-index:3;left:18px;right:18px;bottom:16px;color:#fff;font-size:15px;pointer-events:none;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.stage-cap strong{font:400 1.35rem/1.15 var(--font-display);display:block}
+.stage iframe{position:absolute;left:0;top:44px;width:100%;height:calc(100% - 44px);border:0;display:none}
+.stage-bar{position:absolute;left:0;right:0;top:0;height:44px;display:none;align-items:center;justify-content:space-between;gap:10px;padding:0 10px 0 14px;background:var(--ink);color:#fff;font-size:14px}
+.stage-bar a,.stage-bar button{font:500 14px var(--font-body);background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:var(--r);padding:7px 12px;cursor:pointer;text-decoration:none;transition:background-color .2s,color .2s}
+.stage-bar a:hover,.stage-bar button:hover{background:var(--accent);color:var(--ink)}
+.stage-bar > div{display:flex;gap:8px}
+.stage.on iframe{display:block}
+.stage.on .stage-bar{display:flex}
+.stage.on .stage-start,.stage.on img,.stage.on .stage-cap{display:none}
 
 section{padding:96px 0}
 .head{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:760px;margin-bottom:44px}
@@ -97,55 +110,52 @@ section{padding:96px 0}
 
 /* termin chooser */
 #termin{background:var(--paper-hi)}
-.chooser{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.chooser{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:stretch}
 .opts{display:grid;gap:10px}
-.opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:500 17px/1.3 var(--font-body);color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:18px 18px;cursor:pointer;transition:border-color .2s,background-color .2s,transform .2s var(--ease)}
+.opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:500 17px/1.3 var(--font-body);color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:18px;cursor:pointer;transition:border-color .2s,background-color .2s,transform .2s var(--ease),color .2s}
 .opt:hover{border-color:var(--ink);transform:translateX(3px)}
 .opt[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .opt .n{font:400 1.4rem/1 var(--font-display);width:34px;flex:none;color:var(--muted)}
 .opt[aria-selected="true"] .n{color:var(--accent)}
-.answer{background:var(--paper-2);border-radius:var(--r);padding:34px 34px 30px;min-height:100%;display:flex;flex-direction:column;gap:16px}
+.answers{display:grid}
+.answer{grid-area:1/1;background:var(--paper-2);border-radius:var(--r);padding:34px 34px 30px;display:flex;flex-direction:column;gap:16px}
+.answer.off{visibility:hidden}
 .answer h3{font-size:1.9rem}
 .answer .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .answer small{display:block;color:var(--muted);font-size:15px;margin-top:auto;padding-top:14px;border-top:1px solid var(--rule)}
-.answer[hidden]{display:none}
 
 /* leistungen */
 .phases{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;align-items:start}
 .tabs{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
-.tab{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:baseline;gap:12px;cursor:pointer;padding:15px 4px;border-bottom:1px solid var(--rule);font:400 1.3rem/1.2 var(--font-display);color:var(--ink-2);transition:color .2s,padding-left .2s}
+.tab{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:baseline;gap:12px;cursor:pointer;padding:15px 14px;border-bottom:1px solid var(--rule);font:400 1.3rem/1.2 var(--font-display);color:var(--ink-2);transition:color .2s,background-color .2s}
 .tab .num{font:500 14px var(--font-body);color:var(--muted)}
-.tab:hover{color:var(--ink);padding-left:10px}
-.tab[aria-selected="true"]{color:var(--ink);padding-left:14px;box-shadow:inset 4px 0 0 var(--accent)}
+.tab:hover{color:var(--ink);background:var(--paper-2)}
+.tab[aria-selected="true"]{color:var(--ink);box-shadow:inset 4px 0 0 var(--accent);background:var(--paper-hi)}
 .tab:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .panel{background:var(--paper-hi);border:1px solid var(--rule);border-radius:var(--r);padding:38px;position:sticky;top:96px}
 .panel h3{font-size:2.1rem;margin-bottom:12px}
 .panel p{font-size:1.08rem;max-width:56ch}
-.panel ul{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px}
-.panel li{padding:13px 0 13px 26px;border-top:1px solid var(--rule);position:relative;color:var(--ink);transition:background-color .2s}
+.panel ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px}
+.panel li{padding:13px 0 13px 26px;border-top:1px solid var(--rule);position:relative;color:var(--ink)}
 .panel li::before{content:"";position:absolute;left:4px;top:22px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 1px rgba(24,38,46,.25)}
-.panel li:hover{background:var(--paper)}
 .panel .where{margin-top:22px;font-size:15px;color:var(--muted)}
 .panel[hidden]{display:none}
 
 /* rundgang */
-#rundgang{background:var(--ink);color:#d7e0e3}
+#rundgang{background:var(--ink);color:var(--on-dark)}
 #rundgang h2{color:#fff}
-#rundgang .head p{color:#c4d0d4}
-.rooms{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-rows:auto auto;gap:16px}
-.room{all:unset;position:relative;display:block;cursor:pointer;border-radius:var(--r);overflow:hidden;background:#0f1a20}
-.room img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;transition:transform .6s var(--ease),opacity .3s}
-.room:hover img{transform:scale(1.035)}
+#rundgang .head p{color:var(--on-dark-2)}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.room{all:unset;position:relative;display:block;cursor:pointer;border-radius:var(--r);overflow:hidden;background:#0f1a20;aspect-ratio:4/5}
+.room img{width:100%;height:100%;object-fit:cover;object-position:50% 65%;transition:transform .6s var(--ease)}
+.room:hover img{transform:scale(1.04)}
 .room:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.room .cap{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.94);color:var(--ink);font:500 15px var(--font-body);padding:8px 12px;border-radius:var(--r);transition:background-color .2s}
+.room .cap{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:rgba(255,255,255,.95);color:var(--ink);font:500 15px var(--font-body);padding:10px 12px;border-radius:var(--r);transition:background-color .2s}
+.room .cap i{font-style:normal;font-size:13px;color:var(--muted);transition:color .2s}
 .room:hover .cap{background:var(--accent)}
-.room .cap svg{width:18px;height:18px}
-.room-a{grid-row:span 2;aspect-ratio:auto;min-height:520px}
-.room-b,.room-c{aspect-ratio:16/10}
-.rooms-sub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-.rooms-sub .room{aspect-ratio:16/10}
+.room:hover .cap i{color:var(--ink)}
 .tour-cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:34px}
-.tour-cta p{color:#c4d0d4;font-size:15px}
+.tour-cta p{color:var(--on-dark-2);font-size:15px}
 
 /* dr */
 .dr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
@@ -155,8 +165,7 @@ section{padding:96px 0}
 .card-dr span{font-size:15px;color:var(--muted);display:block}
 blockquote{margin:28px 0 0;padding:0 0 0 22px;border-left:4px solid var(--accent);font:400 1.45rem/1.35 var(--font-display);color:var(--ink);letter-spacing:-.01em}
 .facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.fact{background:var(--paper-hi);border:1px solid var(--rule);border-radius:var(--r);padding:24px;transition:border-color .2s,transform .2s var(--ease)}
-.fact:hover{border-color:var(--ink);transform:translateY(-3px)}
+.fact{background:var(--paper-hi);border:1px solid var(--rule);border-radius:var(--r);padding:24px}
 .fact strong{display:block;font:400 1.45rem/1.15 var(--font-display);color:var(--ink);margin-bottom:8px}
 .fact p{font-size:15.5px}
 details.cv{margin-top:22px;border-top:1px solid var(--ink)}
@@ -167,29 +176,30 @@ details.cv summary i{font-style:normal;font-size:22px;line-height:1;transition:t
 details.cv[open] summary i{transform:rotate(45deg)}
 .cv ol{list-style:none;margin:0;padding:0}
 .cv li{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:18px;padding:12px 2px;border-top:1px solid var(--rule);font-size:15.5px}
-.cv li span{color:var(--muted);font-variant-numeric:tabular-nums}
+.cv li > span{color:var(--muted);font-variant-numeric:tabular-nums}
 .cv li b{font-weight:500;color:var(--ink)}
 
 /* team */
 #team{background:var(--paper-2);padding:80px 0}
 .team{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
 .names{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.name{background:var(--paper-hi);border-radius:var(--r);padding:26px;border:1px solid var(--rule);transition:border-color .2s,transform .2s var(--ease)}
-.name:hover{border-color:var(--ink);transform:translateY(-3px)}
+.name{background:var(--paper-hi);border-radius:var(--r);padding:26px;border:1px solid var(--rule)}
 .name b{display:block;font:400 1.6rem/1.1 var(--font-display);color:var(--ink);margin-bottom:8px}
 .name span{font-size:15px;color:var(--muted)}
 
 /* anfahrt */
 .way{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:stretch}
 .routes{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
-.route{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:22px 2px;border-bottom:1px solid var(--rule);transition:background-color .2s}
-.route:hover{background:var(--paper-2)}
+.route{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:22px 2px;border-bottom:1px solid var(--rule)}
 .route svg{width:30px;height:30px;color:var(--ink)}
 .route b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
 .route p{font-size:15.5px}
-.map{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--paper-2);border:1px solid var(--rule)}
+.map{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--paper-2);border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;text-align:center;padding:28px}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.way .btn{margin-top:22px;align-self:flex-start}
+.map-ph{display:grid;gap:14px;justify-items:center;max-width:36ch}
+.map-ph strong{font:400 1.6rem/1.15 var(--font-display);color:var(--ink)}
+.map-ph p{font-size:14px;color:var(--muted)}
+.way .btn-line{margin-top:22px;align-self:flex-start}
 
 /* kontakt */
 #kontakt{background:var(--paper-hi)}
@@ -209,7 +219,7 @@ textarea{min-height:130px;resize:vertical}
 .form-row{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
 .form-ok{font-size:15px;color:var(--ink)}
 
-footer{background:var(--ink);color:#c4d0d4;padding:56px 0 40px;font-size:15px}
+footer{background:var(--ink);color:var(--on-dark-2);padding:56px 0 40px;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
 footer b{display:block;color:#fff;font-weight:500;margin-bottom:8px}
 footer .fm{font:400 1.5rem/1.1 var(--font-display);color:#fff;margin-bottom:10px}
@@ -217,12 +227,10 @@ footer a{color:#fff;text-decoration-color:rgba(219,228,108,.7)}
 footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px}
 
 /* dialog */
-dialog{border:0;padding:0;width:min(1200px,94vw);height:min(760px,86vh);border-radius:var(--r);background:#0f1a20;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog{border:0;padding:0;width:min(1200px,94vw);height:min(780px,88vh);border-radius:var(--r);background:#0f1a20;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
 dialog::backdrop{background:rgba(12,20,25,.72)}
-dialog iframe{width:100%;height:100%;border:0;display:block}
-.dlg-bar{position:absolute;top:10px;right:10px;display:flex;gap:8px}
-.dlg-bar a,.dlg-bar button{font:500 14px var(--font-body);background:rgba(255,255,255,.94);color:var(--ink);border:0;border-radius:var(--r);padding:10px 14px;cursor:pointer;text-decoration:none;transition:background-color .2s}
-.dlg-bar a:hover,.dlg-bar button:hover{background:var(--accent)}
+dialog .stage-bar{display:flex;position:static}
+dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 
 /* responsive */
 @media (max-width:1060px){.nav{display:none}.menu-btn{display:inline-block}
@@ -230,44 +238,50 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
   .nav.open a{padding:12px 6px;font-size:17px;border-bottom:1px solid var(--rule)}}
 @media (max-width:900px){
   section{padding:72px 0}
-  .hero{padding:28px 0 56px}
+  .hero{padding:24px 0 56px}
   .hero .wrap,.chooser,.phases,.dr,.team,.way,.contact{grid-template-columns:minmax(0,1fr);gap:32px}
-  .hero-ph{order:-1}
+  .stage{order:-1;aspect-ratio:4/3}
   .panel{position:static;padding:26px}
   .panel ul{grid-template-columns:minmax(0,1fr)}
   .rooms{grid-template-columns:minmax(0,1fr)}
-  .room-a{grid-row:auto;min-height:0;aspect-ratio:4/3}
+  .room{aspect-ratio:4/3}
   .tabs{flex-direction:row;flex-wrap:wrap;border-top:0;gap:8px}
-  .tab{flex:none;border:1px solid var(--rule);border-radius:999px;padding:10px 16px;font-size:1.05rem}
+  .tab{border:1px solid var(--rule);border-radius:999px;padding:9px 16px;font-size:1.05rem}
   .tab .num{display:none}
-  .tab:hover{padding-left:16px}
-  .tab[aria-selected="true"]{padding-left:16px;box-shadow:none;background:var(--ink);color:#fff;border-color:var(--ink)}
+  .tab[aria-selected="true"]{box-shadow:none;background:var(--ink);color:#fff;border-color:var(--ink)}
   footer .wrap{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:600px){
   .wrap{padding:0 16px}
   body{font-size:16.5px}
-  .hdr .wrap{gap:10px;min-height:64px}
-  .mark b{font-size:1.12rem}
+  .band{padding:8px 16px;font-size:13px}
+  .band .long{display:none}
+  .hdr .wrap{gap:8px;min-height:62px}
+  .mark b{font-size:1.06rem}
   .mark span{font-size:12px}
+  .lang button{padding:8px;font-size:12px}
+  .menu-btn{padding:8px 10px;font-size:14px}
   .hdr .btn-sm{display:none}
-  .facts,.names,.rooms-sub,form{grid-template-columns:minmax(0,1fr)}
+  .facts,.names,form{grid-template-columns:minmax(0,1fr)}
   .answer{padding:24px}
   .card-dr{padding:20px}
   .card-dr img{width:104px;height:126px}
   .cv li{grid-template-columns:minmax(0,1fr);gap:2px}
   .map{min-height:320px}
   .hero-act .btn{flex:1 1 100%}
+  .disc{width:108px;height:108px}
+  .disc b{font-size:1.8rem}
   dialog{width:100vw;height:88vh;max-width:100vw}
 }
+@media (max-width:360px){.mark span{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<div class="band" id="band" onclick="if(!event.target.closest('a'))window.open('https://webstudio-mirku.ch/','_blank','noopener')">
-  <span class="de"><b>Website-Entwurf</b> von <a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a>, nur zur Ansicht: einige Links und Funktionen sind noch nicht aktiv. Gefällt Ihnen der Entwurf? Wir setzen ihn auf Wunsch auf Ihre bestehende Adresse – der Link bleibt gleich, nur das Aussehen ändert sich.</span>
-  <span class="en"><b>Website draft</b> by <a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a>, for viewing only: some links and features are not active yet. Like the draft? We can put it on your existing address – the link stays the same, only the look changes.</span>
+<div class="band" id="band">
+  <span class="de"><b>Website-Entwurf</b> von <a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a><span class="long">, nur zur Ansicht: einige Links und Funktionen sind noch nicht aktiv. Gefällt Ihnen der Entwurf? Wir setzen ihn auf Wunsch auf Ihre bestehende Adresse – der Link bleibt gleich, nur das Aussehen ändert sich.</span></span>
+  <span class="en"><b>Website draft</b> by <a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a><span class="long">, for viewing only: some links and features are not active yet. Like the draft? We can put it on your existing address – the link stays the same, only the look changes.</span></span>
 </div>
 
 <header class="hdr" id="hdr">
@@ -296,65 +310,68 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
   <div class="wrap">
     <div class="hero-txt">
       <h1><span class="de">Frauen&shy;heilkunde von Frau zu&nbsp;Frau.</span><span class="en">Women’s health, from woman to woman.</span></h1>
-      <p class="lead"><span class="de">Dr. med. Svitlana Filin begleitet Frauen in St. Gallen durch jede Lebensphase.</span><span class="en">Dr. med. Svitlana Filin cares for women in St. Gallen at every stage of life.</span></p>
+      <p class="lead"><span class="de">Dr. med. Svitlana Filin begleitet Frauen in St. Gallen in jeder Lebensphase.</span><span class="en">Dr. med. Svitlana Filin cares for women in St. Gallen at every stage of life.</span></p>
       <div class="hero-act">
         <a class="btn btn-main" href="#termin"><span class="de">Termin vereinbaren</span><span class="en">Book an appointment</span></a>
-        <button class="btn btn-line" type="button" data-tour><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3v18"/><circle cx="12" cy="12" r="9"/></svg><span class="de">360°-Rundgang</span><span class="en">360° tour</span></button>
+        <a class="btn btn-line" href="tel:+41712211070">071 221 10 70</a>
       </div>
       <div class="hero-facts">
-        <a href="tel:+41712211070"><span class="de">Telefon</span><span class="en">Phone</span><strong>071 221 10 70</strong></a>
         <div><span class="de">Sprechstunden</span><span class="en">Consulting hours</span><strong><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span></strong></div>
+        <div><span class="de">Adresse</span><span class="en">Address</span><strong>Schuppisstrasse 10</strong></div>
       </div>
     </div>
-    <figure class="hero-ph">
-      <button type="button" data-tour aria-label="360°-Rundgang öffnen">
-        <img src="img/warteraum_1600.webp" srcset="img/warteraum_800.webp 800w, img/warteraum_1600.webp 1600w" sizes="(max-width:900px) 100vw, 60vw" width="1600" height="875" alt="Heller Warteraum der Praxis mit Panoramafenstern über St. Gallen" fetchpriority="high">
+    <div class="stage" id="stage">
+      <img src="img/warteraum_1600.webp" srcset="img/warteraum_800.webp 800w, img/warteraum_1600.webp 1600w" sizes="(max-width:900px) 100vw, 62vw" width="1600" height="875" alt="Heller Warteraum der Praxis mit Panoramafenstern über St. Gallen" fetchpriority="high">
+      <button class="stage-start" type="button" data-inline-tour aria-label="360°-Rundgang starten">
+        <span class="disc"><b>360°</b><span class="de">Rundgang<br>starten</span><span class="en">Start<br>the tour</span></span>
       </button>
-      <figcaption><span class="de">Warteraum im 4. Obergeschoss</span><span class="en">Waiting room on the 4th floor</span></figcaption>
-    </figure>
+      <div class="stage-cap"><strong><span class="de">Sehen Sie sich in der Praxis um</span><span class="en">Look around the practice</span></strong><span class="de">Warteraum im 4. Obergeschoss</span><span class="en">Waiting room on the 4th floor</span></div>
+      <div class="stage-bar"><span><span class="de">360°-Rundgang</span><span class="en">360° tour</span></span><div><a href="https://tourmkr.com/F18wcQOeBb" target="_blank" rel="noopener"><span class="de">Im neuen Fenster</span><span class="en">New window</span></a><button type="button" data-inline-close><span class="de">Schliessen</span><span class="en">Close</span></button></div></div>
+      <iframe title="360°-Rundgang durch die Praxis" data-src="https://tourmkr.com/F18wcQOeBb" allow="fullscreen; gyroscope; accelerometer" allowfullscreen></iframe>
+    </div>
   </div>
 </section>
 
 <section id="termin" aria-labelledby="t-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="t-h"><span class="de">Wie kommen Sie am schnellsten zum Termin?</span><span class="en">The quickest way to your appointment</span></h2>
-      <p><span class="de">Wählen Sie Ihr Anliegen – wir zeigen Ihnen den direkten Weg.</span><span class="en">Choose what it is about, and we show you the direct way.</span></p>
+      <h2 id="t-h"><span class="de">Der direkte Weg zum Termin</span><span class="en">The direct way to an appointment</span></h2>
+      <p><span class="de">Online, per Telefon oder mit einer Nachricht – je nach Anliegen.</span><span class="en">Online, by phone or with a message, depending on what it is about.</span></p>
     </div>
     <div class="chooser">
       <div class="opts" role="tablist" aria-label="Anliegen">
         <button class="opt" type="button" role="tab" id="o1" aria-controls="a1" aria-selected="true"><span class="n">1</span><span><span class="de">Vorsorge oder Jahreskontrolle</span><span class="en">Check-up or annual exam</span></span></button>
         <button class="opt" type="button" role="tab" id="o2" aria-controls="a2" aria-selected="false" tabindex="-1"><span class="n">2</span><span><span class="de">Schwangerschaft</span><span class="en">Pregnancy</span></span></button>
-        <button class="opt" type="button" role="tab" id="o3" aria-controls="a3" aria-selected="false" tabindex="-1"><span class="n">3</span><span><span class="de">Akute Beschwerden</span><span class="en">Acute symptoms</span></span></button>
-        <button class="opt" type="button" role="tab" id="o4" aria-controls="a4" aria-selected="false" tabindex="-1"><span class="n">4</span><span><span class="de">Eine Frage an die Praxis</span><span class="en">A question for the practice</span></span></button>
+        <button class="opt" type="button" role="tab" id="o3" aria-controls="a3" aria-selected="false" tabindex="-1"><span class="n">3</span><span><span class="de">Notfall, dringende Beratung</span><span class="en">Emergency, urgent advice</span></span></button>
+        <button class="opt" type="button" role="tab" id="o4" aria-controls="a4" aria-selected="false" tabindex="-1"><span class="n">4</span><span><span class="de">Frage ausserhalb der Sprechstunde</span><span class="en">Question outside consulting hours</span></span></button>
       </div>
-      <div>
+      <div class="answers">
         <div class="answer" role="tabpanel" id="a1" aria-labelledby="o1">
-          <h3><span class="de">Online buchen, rund um die Uhr</span><span class="en">Book online, any time</span></h3>
-          <p><span class="de">Freie Termine sehen und direkt reservieren – auch abends und am Wochenende.</span><span class="en">See free slots and reserve one directly, also in the evening and at weekends.</span></p>
+          <h3><span class="de">Online-Termin</span><span class="en">Online appointment</span></h3>
+          <p><span class="de">Freie Termine sehen und jederzeit online reservieren.</span><span class="en">See free slots and reserve one online at any time.</span></p>
           <div class="row">
             <a class="btn btn-main de" href="https://www.onedoc.ch/de/widget/8ed4a322588de7a818982a312d3246551ff05227389016e8c7c66e57f92b5cd4" target="_blank" rel="noopener">Freie Termine ansehen</a>
             <a class="btn btn-main en" href="https://www.onedoc.ch/en/widget/8ed4a322588de7a818982a312d3246551ff05227389016e8c7c66e57f92b5cd4" target="_blank" rel="noopener">See free slots</a>
-            <a class="btn btn-line" href="tel:+41712211070"><span class="de">Lieber anrufen</span><span class="en">Rather call</span></a>
+            <a class="btn btn-line" href="tel:+41712211070"><span class="de">Lieber anrufen</span><span class="en">Prefer to call</span></a>
           </div>
-          <small><span class="de">Können Sie einen Termin nicht wahrnehmen, sagen Sie bitte mindestens 24 Stunden vorher ab.</span><span class="en">If you cannot keep an appointment, please cancel at least 24 hours in advance.</span></small>
+          <small><span class="de">Termine bitte mindestens 24 Stunden im Voraus absagen.</span><span class="en">Please cancel appointments at least 24 hours in advance.</span></small>
         </div>
-        <div class="answer" role="tabpanel" id="a2" aria-labelledby="o2" hidden>
-          <h3><span class="de">Bitte rufen Sie uns an</span><span class="en">Please give us a call</span></h3>
-          <p><span class="de">Schwangerschaftskontrollen und neue Anmeldungen planen wir persönlich am Telefon, damit alle Untersuchungen gut zusammenpassen.</span><span class="en">We plan pregnancy check-ups and new registrations with you in person on the phone, so that every examination fits together.</span></p>
-          <div class="row"><a class="btn btn-main" href="tel:+41712211070">071 221 10 70</a></div>
+        <div class="answer off" role="tabpanel" id="a2" aria-labelledby="o2" aria-hidden="true">
+          <h3><span class="de">Telefonische Terminvereinbarung</span><span class="en">Appointments by phone</span></h3>
+          <p><span class="de">Schwangerschaftskontrollen und neue Schwangerschafts-Anmeldungen vereinbaren Sie telefonisch.</span><span class="en">Pregnancy check-ups and new pregnancy registrations are arranged by phone.</span></p>
+          <div class="row"><a class="btn btn-main" href="tel:+41712211070" tabindex="-1">071 221 10 70</a></div>
           <small><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span></small>
         </div>
-        <div class="answer" role="tabpanel" id="a3" aria-labelledby="o3" hidden>
-          <h3><span class="de">Rufen Sie direkt an</span><span class="en">Call us directly</span></h3>
-          <p><span class="de">Für dringende Beratung und Notfallkonsultationen finden wir während der Sprechstunde einen Platz für Sie.</span><span class="en">For urgent advice and emergency consultations we make room for you during consulting hours.</span></p>
-          <div class="row"><a class="btn btn-main" href="tel:+41712211070">071 221 10 70</a></div>
-          <small><span class="de">In lebensbedrohlichen Situationen wählen Sie die Notrufnummer 144.</span><span class="en">In a life-threatening situation, dial the emergency number 144.</span></small>
+        <div class="answer off" role="tabpanel" id="a3" aria-labelledby="o3" aria-hidden="true">
+          <h3><span class="de">Telefonisch</span><span class="en">By phone</span></h3>
+          <p><span class="de">Notfallkonsultationen und dringende Beratung: Rufen Sie die Praxis an.</span><span class="en">Emergency consultations and urgent advice: call the practice.</span></p>
+          <div class="row"><a class="btn btn-main" href="tel:+41712211070" tabindex="-1">071 221 10 70</a></div>
+          <small><span class="de">In lebensbedrohlichen Situationen: Notruf 144.</span><span class="en">In a life-threatening situation: emergency number 144.</span></small>
         </div>
-        <div class="answer" role="tabpanel" id="a4" aria-labelledby="o4" hidden>
-          <h3><span class="de">Schreiben Sie uns</span><span class="en">Write to us</span></h3>
-          <p><span class="de">Ausserhalb der Sprechstunden erreichen Sie uns über das Kontaktformular. Wir melden uns bei Ihnen.</span><span class="en">Outside consulting hours you can reach us through the contact form. We will get back to you.</span></p>
-          <div class="row"><a class="btn btn-main" href="#kontakt"><span class="de">Zum Kontaktformular</span><span class="en">To the contact form</span></a></div>
+        <div class="answer off" role="tabpanel" id="a4" aria-labelledby="o4" aria-hidden="true">
+          <h3><span class="de">Kontaktformular</span><span class="en">Contact form</span></h3>
+          <p><span class="de">Für Fragen ausserhalb der Sprechstunden ist das Kontaktformular da. Die Praxis meldet sich bei Ihnen.</span><span class="en">For questions outside consulting hours there is the contact form. The practice will get back to you.</span></p>
+          <div class="row"><a class="btn btn-main" href="#kontakt" tabindex="-1"><span class="de">Zum Kontaktformular</span><span class="en">Go to contact form</span></a></div>
           <small>frauenarztpraxis.filin@hin.ch</small>
         </div>
       </div>
@@ -366,13 +383,13 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
   <div class="wrap">
     <div class="head">
       <h2 id="l-h"><span class="de">Für jede Phase des Lebens</span><span class="en">For every stage of life</span></h2>
-      <p><span class="de">Von der ersten Sprechstunde bis in die Wechseljahre – und wenn nötig im Operationssaal.</span><span class="en">From the very first consultation to the menopause, and in the operating theatre when needed.</span></p>
+      <p><span class="de">Von der Mädchensprechstunde bis zu den Wechseljahren – und bei Operationen.</span><span class="en">From the first consultation for girls to the menopause, and for operations.</span></p>
     </div>
     <div class="phases">
       <div class="tabs" role="tablist" aria-label="Leistungen">
         <button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1"><span class="de">Junge Frauen</span><span class="en">Young women</span><span class="num">01</span></button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1"><span class="de">Vorsorge</span><span class="en">Check-ups</span><span class="num">02</span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1"><span class="de">Kinderwunsch</span><span class="en">Wish for a child</span><span class="num">03</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1"><span class="de">Kinderwunsch</span><span class="en">Trying to conceive</span><span class="num">03</span></button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1"><span class="de">Schwangerschaft und Geburt</span><span class="en">Pregnancy and birth</span><span class="num">04</span></button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="p5" id="t5" tabindex="-1"><span class="de">Brust</span><span class="en">Breast</span><span class="num">05</span></button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="p6" id="t6" tabindex="-1"><span class="de">Wechseljahre</span><span class="en">Menopause</span><span class="num">06</span></button>
@@ -381,58 +398,51 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
       <div>
         <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
           <h3><span class="de">Junge Frauen</span><span class="en">Young women</span></h3>
-          <p><span class="de">Die erste Sprechstunde: Zeit für jede Frage und ehrliche Antworten.</span><span class="en">A first consultation with time for every question and honest answers.</span></p>
           <ul>
             <li><span class="de">Mädchensprechstunde</span><span class="en">Consultations for girls</span></li>
             <li><span class="de">HPV-Impfung</span><span class="en">HPV vaccination</span></li>
             <li><span class="de">Beratung bei Verhütungsfragen</span><span class="en">Contraception advice</span></li>
-            <li><span class="de">Behandlung gynäkologischer Beschwerden</span><span class="en">Treatment of gynaecological complaints</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
           <h3><span class="de">Vorsorge</span><span class="en">Check-ups</span></h3>
-          <p><span class="de">Regelmässige Kontrollen, damit Veränderungen früh erkannt werden.</span><span class="en">Regular check-ups, so that changes are found early.</span></p>
           <ul>
             <li><span class="de">Gynäkologische Routinekontrollen</span><span class="en">Routine gynaecological check-ups</span></li>
-            <li><span class="de">Jahreskontrollen</span><span class="en">Annual examinations</span></li>
-            <li><span class="de">Untersuchungen zur Früherkennung</span><span class="en">Early-detection screening</span></li>
-            <li><span class="de">Beratung bei Verhütungsfragen</span><span class="en">Contraception advice</span></li>
+            <li><span class="de">Gynäkologische Jahreskontrollen</span><span class="en">Annual gynaecological examinations</span></li>
+            <li><span class="de">Untersuchung zur Früherkennung</span><span class="en">Early-detection examination</span></li>
             <li><span class="de">Behandlung gynäkologischer Beschwerden</span><span class="en">Treatment of gynaecological complaints</span></li>
             <li><span class="de">Notfallkonsultationen und dringende Beratung</span><span class="en">Emergency consultations and urgent advice</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
-          <h3><span class="de">Kinderwunsch</span><span class="en">Wish for a child</span></h3>
-          <p><span class="de">Gemeinsam klären, was möglich ist, und den nächsten Schritt planen.</span><span class="en">Together we find out what is possible and plan the next step.</span></p>
+          <h3><span class="de">Kinderwunsch</span><span class="en">Trying to conceive</span></h3>
           <ul>
             <li><span class="de">Familienplanung</span><span class="en">Family planning</span></li>
-            <li><span class="de">Abklärung und Behandlung bei Kinderlosigkeit</span><span class="en">Fertility assessment and treatment</span></li>
+            <li><span class="de">Abklärung und Behandlung der Kinderlosigkeit</span><span class="en">Assessment and treatment of infertility</span></li>
             <li><span class="de">Hormonsprechstunde Kinderwunsch</span><span class="en">Hormone consultation for fertility</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
           <h3><span class="de">Schwangerschaft und Geburt</span><span class="en">Pregnancy and birth</span></h3>
-          <p><span class="de">Eine Ärztin von der ersten Kontrolle bis zur Geburt – nach dem Motto «individuell und sicher».</span><span class="en">One doctor from the first check-up to the birth, guided by the motto “individual and safe”.</span></p>
+          <p><span class="de">Nach dem Motto «individuell und sicher».</span><span class="en">Guided by the motto “individual and safe”.</span></p>
           <ul>
             <li><span class="de">Gesamte Schwangerschaftsbetreuung</span><span class="en">Complete pregnancy care</span></li>
-            <li><span class="de">Gynäkologischer und geburtshilflicher Ultraschall</span><span class="en">Gynaecological and obstetric ultrasound</span></li>
+            <li><span class="de">Gynäkologische und geburtshilfliche Ultraschalluntersuchungen</span><span class="en">Gynaecological and obstetric ultrasound</span></li>
             <li><span class="de">Betreuung und Begleitung bei der Geburt</span><span class="en">Care and support during birth</span></li>
           </ul>
           <p class="where"><span class="de">Geburten: HOCH Health Ostschweiz, Spital Wil</span><span class="en">Births: HOCH Health Ostschweiz, Wil Hospital</span></p>
         </div>
         <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
           <h3><span class="de">Brust</span><span class="en">Breast</span></h3>
-          <p><span class="de">Abklärung, Behandlung und Begleitung danach – an einem Ort.</span><span class="en">Assessment, treatment and follow-up care in one place.</span></p>
           <ul>
             <li><span class="de">Brustbeschwerden</span><span class="en">Breast complaints</span></li>
             <li><span class="de">Abklärung und Behandlung bei Brusterkrankungen</span><span class="en">Assessment and treatment of breast conditions</span></li>
-            <li><span class="de">Ultraschalluntersuchung der Brust</span><span class="en">Breast ultrasound</span></li>
+            <li><span class="de">Ultraschalluntersuchungen der Brust</span><span class="en">Breast ultrasound</span></li>
             <li><span class="de">Tumornachsorge</span><span class="en">Follow-up care after cancer</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
           <h3><span class="de">Wechseljahre</span><span class="en">Menopause</span></h3>
-          <p><span class="de">Beschwerden ernst nehmen und die passende Behandlung finden.</span><span class="en">Taking symptoms seriously and finding the right treatment.</span></p>
           <ul>
             <li><span class="de">Beratung und Behandlung in der Menopause</span><span class="en">Menopause advice and treatment</span></li>
             <li><span class="de">Hormonersatztherapie</span><span class="en">Hormone replacement therapy</span></li>
@@ -440,13 +450,12 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
         </div>
         <div class="panel" role="tabpanel" id="p7" aria-labelledby="t7" hidden>
           <h3><span class="de">Operationen</span><span class="en">Surgery</span></h3>
-          <p><span class="de">Frau Dr. Filin operiert selbst – mit Schwerpunkt auf minimalinvasiven Eingriffen.</span><span class="en">Dr Filin performs the operations herself, with a focus on minimally invasive procedures.</span></p>
           <ul>
             <li><span class="de">Laparoskopische Operationen</span><span class="en">Laparoscopic surgery</span></li>
             <li><span class="de">Hysteroskopische Operationen</span><span class="en">Hysteroscopic surgery</span></li>
             <li><span class="de">Operationen bei Inkontinenz</span><span class="en">Surgery for incontinence</span></li>
           </ul>
-          <p class="where"><span class="de">Im Spital Wil (HOCH Health Ostschweiz) und in der Thurklinik Niederuzwil</span><span class="en">At Wil Hospital (HOCH Health Ostschweiz) and the Thurklinik in Niederuzwil</span></p>
+          <p class="where"><span class="de">Bei Operationen betreut Sie die Praxis in der Thurklinik Niederuzwil und im Spital Wil (HOCH Health Ostschweiz).</span><span class="en">For operations, the practice cares for you at the Thurklinik in Niederuzwil and at Wil Hospital (HOCH Health Ostschweiz).</span></p>
         </div>
       </div>
     </div>
@@ -456,36 +465,26 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
 <section id="rundgang" aria-labelledby="r-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="r-h"><span class="de">Schauen Sie sich vorher um</span><span class="en">Have a look around first</span></h2>
-      <p><span class="de">Viel Licht, viel Platz, Blick über die Stadt. Tippen Sie auf einen Raum – der 360°-Rundgang öffnet sich direkt hier.</span><span class="en">Lots of light, lots of space, a view over the city. Tap a room and the 360° tour opens right here.</span></p>
+      <h2 id="r-h"><span class="de">Die Praxis im 4. Obergeschoss</span><span class="en">The practice on the 4th floor</span></h2>
+      <p><span class="de">Viel Licht, grosse Fenster, Blick über die Stadt. Ein Klick auf ein Bild öffnet den 360°-Rundgang.</span><span class="en">Lots of light, large windows, a view over the city. Click a picture to open the 360° tour.</span></p>
     </div>
     <div class="rooms">
-      <button class="room room-a" type="button" data-tour>
-        <img src="img/fensterplatz_1600.webp" srcset="img/fensterplatz_800.webp 800w, img/fensterplatz_1600.webp 1600w" sizes="(max-width:900px) 100vw, 58vw" width="1600" height="1333" loading="lazy" alt="Sprechzimmer mit grossem Fenster und Kunstdruck">
-        <span class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="4"/></svg><span class="de">Sprechzimmer am Fenster</span><span class="en">Consulting room by the window</span></span>
-      </button>
-      <button class="room room-b" type="button" data-tour>
-        <img src="img/anmeldung_800.webp" srcset="img/anmeldung_800.webp 800w, img/anmeldung_1600.webp 1600w" sizes="(max-width:900px) 100vw, 42vw" width="800" height="500" loading="lazy" alt="Anmeldung der Frauenarztpraxis">
-        <span class="cap"><span class="de">Anmeldung</span><span class="en">Reception</span></span>
-      </button>
-      <button class="room room-c" type="button" data-tour>
-        <img src="img/aussicht_800.webp" srcset="img/aussicht_800.webp 800w, img/aussicht_1600.webp 1600w" sizes="(max-width:900px) 100vw, 42vw" width="800" height="450" loading="lazy" alt="Warteraum mit Panoramafenstern">
-        <span class="cap"><span class="de">Warteraum</span><span class="en">Waiting room</span></span>
-      </button>
-    </div>
-    <div class="rooms-sub">
       <button class="room" type="button" data-tour>
-        <img src="img/sprechzimmer_800.webp" srcset="img/sprechzimmer_800.webp 800w, img/sprechzimmer_1600.webp 1600w" sizes="(max-width:600px) 100vw, 50vw" width="800" height="500" loading="lazy" alt="Besprechungszimmer">
-        <span class="cap"><span class="de">Besprechung</span><span class="en">Consultation</span></span>
+        <img src="img/anmeldung_800.webp" srcset="img/anmeldung_800.webp 800w, img/anmeldung_1600.webp 1600w" sizes="(max-width:900px) 100vw, 33vw" width="800" height="370" loading="lazy" alt="Anmeldung der Frauenarztpraxis">
+        <span class="cap"><span class="de">Anmeldung</span><span class="en">Reception</span><i>360°</i></span>
       </button>
       <button class="room" type="button" data-tour>
-        <img src="img/untersuchung_800.webp" srcset="img/untersuchung_800.webp 800w, img/untersuchung_1600.webp 1600w" sizes="(max-width:600px) 100vw, 50vw" width="800" height="500" loading="lazy" alt="Untersuchungszimmer mit Fenster">
-        <span class="cap"><span class="de">Untersuchungszimmer</span><span class="en">Examination room</span></span>
+        <img src="img/sprechzimmer_800.webp" srcset="img/sprechzimmer_800.webp 800w, img/sprechzimmer_1600.webp 1600w" sizes="(max-width:900px) 100vw, 33vw" width="800" height="350" loading="lazy" alt="Sprechzimmer mit Schreibtisch">
+        <span class="cap"><span class="de">Sprechzimmer</span><span class="en">Consulting room</span><i>360°</i></span>
+      </button>
+      <button class="room" type="button" data-tour>
+        <img src="img/fensterplatz_800.webp" srcset="img/fensterplatz_800.webp 800w, img/fensterplatz_1600.webp 1600w" sizes="(max-width:900px) 100vw, 33vw" width="800" height="573" loading="lazy" alt="Untersuchungszimmer mit grossem Fenster">
+        <span class="cap"><span class="de">Untersuchungszimmer</span><span class="en">Examination room</span><i>360°</i></span>
       </button>
     </div>
     <div class="tour-cta">
-      <button class="btn btn-main" type="button" data-tour><span class="de">Ganzen Rundgang öffnen</span><span class="en">Open the full tour</span></button>
-      <p><span class="de">Die Praxis ist rollstuhlgängig und liegt im 4. Obergeschoss.</span><span class="en">The practice is wheelchair accessible, on the 4th floor.</span></p>
+      <button class="btn btn-main" type="button" data-tour><span class="de">360°-Rundgang öffnen</span><span class="en">Open the 360° tour</span></button>
+      <p><span class="de">Die Praxis ist rollstuhlgängig.</span><span class="en">The practice is wheelchair accessible.</span></p>
     </div>
   </div>
 </section>
@@ -500,18 +499,18 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
       <blockquote><span class="de">«Als Mutter einer Tochter kann ich mich umfassend in die Situation von werdenden Müttern versetzen.»</span><span class="en">“As the mother of a daughter, I can fully put myself in the place of mothers-to-be.”</span></blockquote>
     </div>
     <div>
-      <h2 id="d-h" style="margin-bottom:28px"><span class="de">Ihre Ärztin, vom ersten Gespräch bis in den OP</span><span class="en">Your doctor, from the first talk to the operating theatre</span></h2>
+      <h2 id="d-h" style="margin-bottom:28px"><span class="de">Frau Dr. Filin</span><span class="en">Dr Svitlana Filin</span></h2>
       <div class="facts">
         <div class="fact"><strong><span class="de">Seit 2017</span><span class="en">Since 2017</span></strong><p><span class="de">eigene Frauenarztpraxis in St. Gallen</span><span class="en">her own gynaecology practice in St. Gallen</span></p></div>
         <div class="fact"><strong><span class="de">Minimalinvasiv</span><span class="en">Minimally invasive</span></strong><p><span class="de">ihre Stärke in der operativen Gynäkologie</span><span class="en">her strength in gynaecological surgery</span></p></div>
         <div class="fact"><strong><span class="de">Spital Wil</span><span class="en">Wil Hospital</span></strong><p><span class="de">Geburten und Operationen, HOCH Health Ostschweiz</span><span class="en">births and operations, HOCH Health Ostschweiz</span></p></div>
-        <div class="fact"><strong><span class="de">Thurklinik</span><span class="en">Thurklinik</span></strong><p><span class="de">Operationen in Niederuzwil</span><span class="en">operations in Niederuzwil</span></p></div>
+        <div class="fact"><strong>Thurklinik</strong><p><span class="de">Operationen in Niederuzwil</span><span class="en">operations in Niederuzwil</span></p></div>
       </div>
       <details class="cv">
-        <summary><span class="de">Werdegang anzeigen</span><span class="en">Show career</span><i aria-hidden="true">+</i></summary>
+        <summary><span class="de">Werdegang anzeigen</span><span class="en">Show CV</span><i aria-hidden="true">+</i></summary>
         <ol>
           <li><span><span class="de">seit Okt. 2025</span><span class="en">since Oct 2025</span></span><div><b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics</span></b>, HOCH Spital Wil <span class="de">und</span><span class="en">and</span> Thurklinik AG</div></li>
-          <li><span><span class="de">seit Jan. 2017</span><span class="en">since Jan 2017</span></span><div><b><span class="de">Gründung der eigenen Praxis</span><span class="en">Founded her own practice</span></b>, St. Gallen</div></li>
+          <li><span><span class="de">Jan. 2017</span><span class="en">Jan 2017</span></span><div><b><span class="de">Eigene Praxis</span><span class="en">Her own practice</span></b>, St. Gallen</div></li>
           <li><span>2017–2025</span><div><b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics</span></b>, Klinik Stephanshorn</div></li>
           <li><span>2015–2016</span><div><b><span class="de">Leitende Ärztin</span><span class="en">Senior consultant</span></b>, <span class="de">Frauenklinik Spital SRO, Langenthal</span><span class="en">women’s clinic, SRO Hospital, Langenthal</span></div></li>
           <li><span>2012–2014</span><div><b><span class="de">Oberärztin Gynäkologie und Geburtshilfe</span><span class="en">Consultant, gynaecology and obstetrics</span></b>, Helios-Klinik Hünfeld (DE)</div></li>
@@ -530,8 +529,8 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
 <section id="team" aria-labelledby="tm-h">
   <div class="wrap team">
     <div>
-      <h2 id="tm-h"><span class="de">Die erste Stimme am Telefon</span><span class="en">The first voice on the phone</span></h2>
-      <p style="margin-top:16px;font-size:1.1rem"><span class="de">Unsere Praxisassistentinnen nehmen Ihre Anliegen am Telefon und am Empfang entgegen.</span><span class="en">Our practice assistants take care of your requests on the phone and at reception.</span></p>
+      <h2 id="tm-h"><span class="de">Am Telefon und am Empfang</span><span class="en">On the phone and at reception</span></h2>
+      <p style="margin-top:16px;font-size:1.1rem"><span class="de">Die Praxisassistentinnen sind Ihre ersten Ansprechpartnerinnen.</span><span class="en">The practice assistants are your first point of contact.</span></p>
     </div>
     <div class="names">
       <div class="name"><b>Florentina Shala</b><span class="de">Dipl. Medizinische Praxisassistentin</span><span class="en">Certified medical practice assistant</span></div>
@@ -543,7 +542,7 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
 <section id="anfahrt" aria-labelledby="w-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="w-h"><span class="de">So finden Sie uns</span><span class="en">How to find us</span></h2>
+      <h2 id="w-h"><span class="de">So finden Sie die Praxis</span><span class="en">How to find the practice</span></h2>
       <p>Schuppisstrasse 10, 9016 St. Gallen</p>
     </div>
     <div class="way">
@@ -555,8 +554,12 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
         </div>
         <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Schuppisstrasse+10,+9016+St.+Gallen" target="_blank" rel="noopener"><span class="de">Route planen</span><span class="en">Plan your route</span></a>
       </div>
-      <div class="map">
-        <iframe title="Karte: Schuppisstrasse 10, 9016 St. Gallen" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Schuppisstrasse%2010%2C%209016%20St.%20Gallen&amp;z=15&amp;output=embed"></iframe>
+      <div class="map" id="map">
+        <div class="map-ph">
+          <strong>Schuppisstrasse 10<br>9016 St. Gallen</strong>
+          <button class="btn btn-main" type="button" id="map-load"><span class="de">Karte anzeigen</span><span class="en">Show map</span></button>
+          <p><span class="de">Die Karte wird erst nach dem Klick von Google Maps geladen.</span><span class="en">The map is only loaded from Google Maps after you click.</span></p>
+        </div>
       </div>
     </div>
   </div>
@@ -579,7 +582,7 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
       <label><span>E-Mail</span><input type="email" name="email" autocomplete="email" required></label>
       <label><span><span class="de">Telefon</span><span class="en">Phone</span></span><input type="tel" name="tel" autocomplete="tel"></label>
       <label class="full"><span><span class="de">Ihre Nachricht</span><span class="en">Your message</span></span><textarea name="msg" required></textarea></label>
-      <p class="form-note"><span class="de">Für Termine rufen Sie uns bitte an oder buchen Sie online. Das Formular ist für Fragen ausserhalb der Sprechstunde.</span><span class="en">For appointments, please call us or book online. This form is for questions outside consulting hours.</span></p>
+      <p class="form-note"><span class="de">Für Termine: telefonisch oder online. Das Formular ist für Fragen ausserhalb der Sprechstunden.</span><span class="en">For appointments: by phone or online. The form is for questions outside consulting hours.</span></p>
       <div class="form-row">
         <button class="btn btn-main" type="submit"><span class="de">Nachricht senden</span><span class="en">Send message</span></button>
         <span class="form-ok" id="form-ok" role="status" hidden><span class="de">Im Entwurf ist das Senden noch nicht aktiv.</span><span class="en">Sending is not active in the draft yet.</span></span>
@@ -613,11 +616,8 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
 </footer>
 
 <dialog id="tour" aria-label="360°-Rundgang">
+  <div class="stage-bar"><span><span class="de">360°-Rundgang</span><span class="en">360° tour</span></span><div><a href="https://tourmkr.com/F18wcQOeBb" target="_blank" rel="noopener"><span class="de">Im neuen Fenster</span><span class="en">New window</span></a><button type="button" id="tour-close"><span class="de">Schliessen</span><span class="en">Close</span></button></div></div>
   <iframe title="360°-Rundgang durch die Praxis" data-src="https://tourmkr.com/F18wcQOeBb" allow="fullscreen; gyroscope; accelerometer" allowfullscreen></iframe>
-  <div class="dlg-bar">
-    <a href="https://tourmkr.com/F18wcQOeBb" target="_blank" rel="noopener"><span class="de">Im neuen Fenster</span><span class="en">New window</span></a>
-    <button type="button" id="tour-close"><span class="de">Schliessen</span><span class="en">Close</span></button>
-  </div>
 </dialog>
 
 <script>
@@ -634,7 +634,6 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
   setLang(q==='en'||q==='de'?q:(saved||'de'));
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
 
-  // header slides away on scroll down, back on scroll up
   var hdr=document.getElementById('hdr'),last=scrollY;
   addEventListener('scroll',function(){
     var y=scrollY;
@@ -648,10 +647,10 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
   mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false')});
   nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeNav)});
 
-  function tabs(list,sel){
+  function tabs(list,sel,show){
     var t=[].slice.call(list.querySelectorAll(sel));
     function pick(b,focus){
-      t.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+      t.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;show(document.getElementById(x.getAttribute('aria-controls')),on)});
       if(focus)b.focus();
     }
     t.forEach(function(b,i){
@@ -664,8 +663,12 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
       });
     });
   }
-  tabs(document.querySelector('.opts'),'.opt');
-  tabs(document.querySelector('.tabs'),'.tab');
+  tabs(document.querySelector('.opts'),'.opt',function(p,on){p.classList.toggle('off',!on);p.setAttribute('aria-hidden',on?'false':'true');p.querySelectorAll('a').forEach(function(a){a.tabIndex=on?0:-1})});
+  tabs(document.querySelector('.tabs'),'.tab',function(p,on){p.hidden=!on});
+
+  var stage=document.getElementById('stage'),sf=stage.querySelector('iframe');
+  stage.querySelector('[data-inline-tour]').addEventListener('click',function(){if(!sf.src)sf.src=sf.dataset.src;stage.classList.add('on')});
+  stage.querySelector('[data-inline-close]').addEventListener('click',function(){stage.classList.remove('on');sf.removeAttribute('src')});
 
   var dlg=document.getElementById('tour'),fr=dlg.querySelector('iframe');
   document.querySelectorAll('[data-tour]').forEach(function(b){b.addEventListener('click',function(){
@@ -673,7 +676,16 @@ dialog iframe{width:100%;height:100%;border:0;display:block}
     if(dlg.showModal)dlg.showModal();else window.open(fr.dataset.src,'_blank','noopener');
   })});
   document.getElementById('tour-close').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('close',function(){fr.removeAttribute('src')});
   dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+
+  document.getElementById('map-load').addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.title='Karte: Schuppisstrasse 10, 9016 St. Gallen';
+    f.src='https://maps.google.com/maps?q=Schuppisstrasse%2010%2C%209016%20St.%20Gallen&z=15&output=embed';
+    f.referrerPolicy='no-referrer-when-downgrade';
+    document.getElementById('map').appendChild(f);
+  });
 
   document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-ok').hidden=false});
 })();

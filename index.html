@@ -19,7 +19,7 @@
 @font-face{font-family:"Hedvig Letters Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/HedvigLettersSerif-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Hedvig Letters Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/HedvigLettersSerif-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
 :root{
-  --paper:#f0f4f3; --paper-2:#ecf0f0; --paper-hi:#ffffff;
+  --paper:#f0f4f3; --paper-2:#ecf0f0; --sage:#eef2d9; --ring:rgba(150,165,60,.16); --paper-hi:#ffffff;
   --ink:#18262e; --ink-2:#384a53; --muted:#5b6b73; --rule:#d3dcdf;
   --accent:#dbe46c; --accent-hi:#e6ed93; --accent-ink:#18262e;
   --focus:#1f5fa8; --veil:rgba(15,26,32,.38); --on-dark:#d7e0e3; --on-dark-2:#c4d0d4;
@@ -109,7 +109,6 @@ html.en .de,html.ru .de{display:none!important}
 .stage.on .stage-start,.stage.on img,.stage.on .stage-cap{display:none}
 
 section{padding:96px 0}
-main > section + section{border-top:1px solid var(--rule)}
 .head{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:760px;margin-bottom:44px}
 .head p{font-size:1.1rem}
 
@@ -149,22 +148,25 @@ main > section + section{border-top:1px solid var(--rule)}
 .geb{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
 .geb-art{margin:0;display:flex;justify-content:center}
 .draw{width:100%;max-width:400px;height:auto;overflow:visible}
-.draw .sun{fill:var(--accent);opacity:.55}
+.draw .sun{fill:var(--accent);opacity:.7}
 .draw path{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .draw .baby{stroke-width:1.8}
 .js .draw path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.6s var(--ease)}
 .js .draw .sun{transform:scale(.6);transform-origin:146px 196px;opacity:0;transition:transform 1.4s var(--ease),opacity 1.4s var(--ease)}
 .js .draw.in path{stroke-dashoffset:0}
-.js .draw.in .sun{transform:none;opacity:.55}
+.js .draw.in .sun{transform:none;opacity:.7}
 .js .draw.in .baby{transition-delay:1.6s}
 .geb-txt{display:grid;gap:24px}
 .geb-q{font:400 1.5rem/1.35 var(--font-display);color:var(--ink);letter-spacing:-.01em;max-width:34ch}
 .geb-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .geb-list li{background:var(--paper-hi);border:1px solid var(--rule);border-radius:var(--r);padding:18px;font-size:15px}
 .geb-list b{display:block;font:400 1.2rem/1.15 var(--font-display);color:var(--ink);margin-bottom:6px}
-.geb-photo{margin:0;display:flex;gap:16px;align-items:end}
-.geb-photo img{width:200px;aspect-ratio:1;object-fit:cover;border-radius:var(--r)}
-.geb-photo figcaption{font-size:14px;color:var(--muted)}
+#geburt{background-color:var(--sage);background-image:repeating-radial-gradient(circle at 21% 42%,transparent 0 46px,var(--ring) 46px 47.5px);}
+.geb-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.geb-photos figure{margin:0;background:var(--paper-hi);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.geb-photos img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.geb-photos figure:nth-child(2) img{object-position:50% 0}
+.geb-photos figcaption{padding:12px 16px;font-size:14px;color:var(--ink-2)}
 
 /* rundgang */
 .rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -211,7 +213,10 @@ blockquote{margin:28px 0 0;padding:0 0 0 22px;border-left:4px solid var(--accent
 .cv li b{font-weight:500;color:var(--ink)}
 
 /* team */
-#team{padding:80px 0}
+#team{padding:0 0 96px}
+#dr-filin,#team{background:var(--paper-hi)}
+#dr-filin .fact,#dr-filin .card-dr,#dr-filin .cv-btn,#team .name{background:var(--paper)}
+#dr-filin .cv-btn:hover{background:var(--ink)}
 .team{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
 .names{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .name{background:var(--paper-hi);border-radius:var(--r);padding:26px;border:1px solid var(--rule)}
@@ -225,11 +230,11 @@ blockquote{margin:28px 0 0;padding:0 0 0 22px;border-left:4px solid var(--accent
 .route svg{width:30px;height:30px;color:var(--ink)}
 .route b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
 .route p{font-size:15.5px}
-.map{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--paper-hi);border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;text-align:center;padding:28px}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.map-ph{display:grid;gap:14px;justify-items:center;max-width:36ch}
-.map-ph strong{font:400 1.6rem/1.15 var(--font-display);color:var(--ink)}
-.map-ph p{font-size:14px;color:var(--muted)}
+.map{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--sage);box-shadow:0 0 0 8px var(--sage),var(--shadow)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.45) contrast(.96) brightness(1.03)}
+.map::after{content:"";position:absolute;inset:0;background:var(--accent);mix-blend-mode:multiply;opacity:.14;pointer-events:none}
+.map-card{position:absolute;z-index:2;left:16px;bottom:16px;display:grid;gap:2px;background:var(--paper-hi);border-left:4px solid var(--accent);border-radius:var(--r);padding:14px 18px;font-size:14px;color:var(--ink-2);box-shadow:var(--shadow);max-width:calc(100% - 32px)}
+.map-card b{font:400 1.15rem/1.2 var(--font-display);color:var(--ink)}
 .way .btn-line{margin-top:22px;align-self:flex-start}
 
 /* kontakt */
@@ -249,7 +254,7 @@ textarea{min-height:130px;resize:vertical}
 .form-row{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
 .form-ok{font-size:15px;color:var(--ink)}
 
-footer{color:var(--ink-2);padding:56px 0 40px;font-size:15px;border-top:1px solid var(--rule)}
+footer{color:var(--ink-2);padding:40px 0 40px;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
 footer b{display:block;color:var(--ink);font-weight:500;margin-bottom:8px}
 footer .fm{font:400 1.5rem/1.1 var(--font-display);color:var(--ink);margin-bottom:10px}
@@ -271,7 +276,8 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
   .phases > div:last-child{display:flex;flex-direction:column}
   .panel{position:static;flex:1}
   .geb{align-items:stretch}
-  .geb-txt{align-content:space-between}
+  .geb-art{position:relative;min-height:420px}
+  .geb-art .draw{position:absolute;inset:0;width:100%;height:100%;max-width:none}
   .dr{align-items:stretch}
   .dr > div:first-child{display:flex;flex-direction:column}
   .dr blockquote{margin-top:auto}
@@ -302,6 +308,7 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
   .panel ul{grid-template-columns:minmax(0,1fr)}
   .rooms{grid-template-columns:minmax(0,1fr)}
   .geb-list{grid-template-columns:minmax(0,1fr)}
+  .geb-photos{grid-template-columns:minmax(0,1fr);margin-top:36px}
   .draw{max-width:300px}
   .room{aspect-ratio:4/3}
   .tabs{flex-direction:row;flex-wrap:wrap;border-top:0;gap:8px}
@@ -545,11 +552,12 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
         <li><b><span class="de">Das Kind zuerst</span><span class="en">The child first</span><span class="ru">Ребёнок прежде всего</span></b><span class="de">Sicherheit und Wohl des Kindes haben oberste Priorität</span><span class="en">the child’s safety and wellbeing come first</span><span class="ru">безопасность и благополучие ребёнка — главный приоритет</span></li>
         <li><b><span class="de">Natürliche Geburt</span><span class="en">Natural birth</span><span class="ru">Естественные роды</span></b><span class="de">liegt Frau Dr. Filin sehr am Herzen</span><span class="en">is very close to Dr Filin’s heart</span><span class="ru">особенно близки сердцу д-ра Филин</span></li>
       </ul>
-      <figure class="geb-photo">
-        <img src="img/bildwand_600.webp" srcset="img/bildwand_600.webp 600w, img/bildwand_1200.webp 1200w" sizes="(max-width:900px) 100vw, 320px" width="600" height="587" loading="lazy" alt="Linienbild einer werdenden Mutter und ein Aquarell an der Wand der Praxis">
-        <figcaption><span class="de">So hängt es an der Wand der Praxis.</span><span class="en">As it hangs on the practice wall.</span><span class="ru">Так это висит на стене в практике.</span></figcaption>
-      </figure>
     </div>
+  </div>
+  <div class="wrap geb-photos">
+    <figure><img src="img/bildwand43_600.webp" srcset="img/bildwand43_600.webp 600w, img/bildwand43_1200.webp 1200w" sizes="(max-width:900px) 100vw, 33vw" width="600" height="450" loading="lazy" alt="Linienbild einer werdenden Mutter und ein Aquarell an der Wand der Praxis"><figcaption><span class="de">Bilder an der Wand der Praxis</span><span class="en">Pictures on the practice wall</span><span class="ru">Картины на стене практики</span></figcaption></figure>
+    <figure><img src="img/fotowand_600.webp" srcset="img/fotowand_600.webp 600w, img/fotowand_1200.webp 1200w" sizes="(max-width:900px) 100vw, 33vw" width="600" height="450" loading="lazy" alt="Fotowand in der Praxis"><figcaption><span class="de">Fotowand in der Praxis</span><span class="en">Photo wall in the practice</span><span class="ru">Фотостена в практике</span></figcaption></figure>
+    <figure><img src="img/ultraschall_600.webp" srcset="img/ultraschall_600.webp 600w, img/ultraschall_1200.webp 1200w" sizes="(max-width:900px) 100vw, 33vw" width="600" height="450" loading="lazy" alt="Behandlungszimmer mit Ultraschallgerät"><figcaption><span class="de">Ultraschall in der Praxis</span><span class="en">Ultrasound in the practice</span><span class="ru">УЗИ в практике</span></figcaption></figure>
   </div>
 </section>
 
@@ -652,11 +660,8 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
         <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Schuppisstrasse+10,+9016+St.+Gallen" target="_blank" rel="noopener"><span class="de">Route planen</span><span class="en">Plan your route</span><span class="ru">Проложить маршрут</span></a>
       </div>
       <div class="map" id="map">
-        <div class="map-ph">
-          <strong>Schuppisstrasse 10<br>9016 St. Gallen</strong>
-          <button class="btn btn-main" type="button" id="map-load"><span class="de">Karte anzeigen</span><span class="en">Show map</span><span class="ru">Показать карту</span></button>
-          <p><span class="de">Die Karte wird erst nach dem Klick von Google Maps geladen.</span><span class="en">The map is only loaded from Google Maps after you click.</span><span class="ru">Карта загружается из Google Maps только после клика.</span></p>
-        </div>
+        <iframe title="Karte: Schuppisstrasse 10, 9016 St. Gallen" src="https://maps.google.com/maps?q=Schuppisstrasse%2010%2C%209016%20St.%20Gallen&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-card"><b>Dr. med. Svitlana Filin</b><span>Schuppisstrasse 10, 9016 St. Gallen</span><span class="de">4. Obergeschoss, Bus 9 «Schuppis Nord»</span><span class="en">4th floor, bus 9 “Schuppis Nord”</span><span class="ru">4-й этаж, автобус № 9 «Schuppis Nord»</span></div>
       </div>
     </div>
   </div>
@@ -783,13 +788,7 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
   dlg.addEventListener('close',function(){fr.removeAttribute('src')});
   dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 
-  document.getElementById('map-load').addEventListener('click',function(){
-    var f=document.createElement('iframe');
-    f.title='Karte: Schuppisstrasse 10, 9016 St. Gallen';
-    f.src='https://maps.google.com/maps?q=Schuppisstrasse%2010%2C%209016%20St.%20Gallen&z=15&output=embed';
-    f.referrerPolicy='no-referrer-when-downgrade';
-    document.getElementById('map').appendChild(f);
-  });
+
 
   document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-ok').hidden=false});
 })();

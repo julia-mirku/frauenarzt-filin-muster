@@ -14,6 +14,8 @@
 /* critique: one citron signal taken from the building's window frames, cool paper, serif heads; every fact from the practice's current site */
 @font-face{font-family:"Geist";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/Geist-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Geist";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/Geist-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Geist";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/Geist-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Hedvig Letters Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/SourceSerif4-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:"Hedvig Letters Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/HedvigLettersSerif-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Hedvig Letters Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/HedvigLettersSerif-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
 :root{
@@ -41,7 +43,8 @@ h3{font-size:1.55rem;letter-spacing:-.01em}
 p{margin:0}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
 html:not(.en) .en{display:none!important}
-html.en .de{display:none!important}
+html:not(.ru) .ru{display:none!important}
+html.en .de,html.ru .de{display:none!important}
 
 /* draft band */
 .band{background:var(--ink);color:var(--on-dark);font-size:14px;line-height:1.45;padding:9px 24px;text-align:center}
@@ -314,25 +317,27 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <div class="band" id="band">
   <span class="de"><b>Website-Entwurf</b> von <a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a><span class="long">, nur zur Ansicht: einige Links und Funktionen sind noch nicht aktiv. Gefällt Ihnen der Entwurf? Wir setzen ihn auf Wunsch auf Ihre bestehende Adresse – der Link bleibt gleich, nur das Aussehen ändert sich.</span></span>
   <span class="en"><b>Website draft</b> by <a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a><span class="long">, for viewing only: some links and features are not active yet. Like the draft? We can put it on your existing address – the link stays the same, only the look changes.</span></span>
+  <span class="ru"><b>Образец сайта</b> от <a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a><span class="long">, только для просмотра: некоторые ссылки и функции ещё не работают. Нравится образец? По желанию перенесём его на ваш нынешний адрес — ссылка останется прежней, изменится только внешний вид.</span></span>
 </div>
 
 <header class="hdr" id="hdr">
   <div class="wrap">
-    <a class="mark" href="#top"><b>Dr. med. Svitlana Filin</b><span class="de">Frauenarztpraxis St. Gallen</span><span class="en">Gynaecology practice, St. Gallen</span></a>
+    <a class="mark" href="#top"><b>Dr. med. Svitlana Filin</b><span class="de">Frauenarztpraxis St. Gallen</span><span class="en">Gynaecology practice, St. Gallen</span><span class="ru">Гинекологическая практика, Санкт-Галлен</span></a>
     <nav class="nav" id="nav" aria-label="Navigation">
-      <a href="#leistungen"><span class="de">Leistungen</span><span class="en">Services</span></a>
-      <a href="#rundgang"><span class="de">Praxis</span><span class="en">Practice</span></a>
-      <a href="#dr-filin"><span class="de">Frau Dr. Filin</span><span class="en">Dr Filin</span></a>
-      <a href="#team">Team</a>
-      <a href="#anfahrt"><span class="de">Anfahrt</span><span class="en">Directions</span></a>
-      <a href="#kontakt"><span class="de">Kontakt</span><span class="en">Contact</span></a>
+      <a href="#leistungen"><span class="de">Leistungen</span><span class="en">Services</span><span class="ru">Услуги</span></a>
+      <a href="#rundgang"><span class="de">Praxis</span><span class="en">Practice</span><span class="ru">Практика</span></a>
+      <a href="#dr-filin"><span class="de">Frau Dr. Filin</span><span class="en">Dr Filin</span><span class="ru">Д-р Филин</span></a>
+      <a href="#team"><span class="de">Team</span><span class="en">Team</span><span class="ru">Команда</span></a>
+      <a href="#anfahrt"><span class="de">Anfahrt</span><span class="en">Directions</span><span class="ru">Как добраться</span></a>
+      <a href="#kontakt"><span class="de">Kontakt</span><span class="en">Contact</span><span class="ru">Контакты</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Sprache / Language">
       <button type="button" data-lang="de" aria-pressed="true">DE</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
     </div>
-    <a class="btn btn-main btn-sm" href="#termin"><span class="de">Termin</span><span class="en">Appointment</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="de">Menü</span><span class="en">Menu</span></button>
+    <a class="btn btn-main btn-sm" href="#termin"><span class="de">Termin</span><span class="en">Appointment</span><span class="ru">Запись</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="de">Menü</span><span class="en">Menu</span><span class="ru">Меню</span></button>
   </div>
 </header>
 
@@ -341,24 +346,24 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <section class="hero" aria-label="Willkommen">
   <div class="wrap">
     <div class="hero-txt">
-      <h1><span class="de">Frauen&shy;heilkunde von Frau zu&nbsp;Frau.</span><span class="en">Women’s health, from woman to woman.</span></h1>
-      <p class="lead"><span class="de">Dr. med. Svitlana Filin begleitet Frauen in St. Gallen in jeder Lebensphase.</span><span class="en">Dr. med. Svitlana Filin cares for women in St. Gallen at every stage of life.</span></p>
+      <h1><span class="de">Frauen&shy;heilkunde von Frau zu&nbsp;Frau.</span><span class="en">Women’s health, from woman to woman.</span><span class="ru">Женское здоровье — от женщины к женщине.</span></h1>
+      <p class="lead"><span class="de">Dr. med. Svitlana Filin begleitet Frauen in St. Gallen in jeder Lebensphase.</span><span class="en">Dr. med. Svitlana Filin cares for women in St. Gallen at every stage of life.</span><span class="ru">Д-р мед. Светлана Филин сопровождает женщин в Санкт-Галлене на каждом этапе жизни.</span></p>
       <div class="hero-act">
-        <a class="btn btn-main" href="#termin"><span class="de">Termin vereinbaren</span><span class="en">Book an appointment</span></a>
+        <a class="btn btn-main" href="#termin"><span class="de">Termin vereinbaren</span><span class="en">Book an appointment</span><span class="ru">Записаться на приём</span></a>
         <a class="btn btn-line" href="tel:+41712211070">071 221 10 70</a>
       </div>
       <div class="hero-facts">
-        <div><span class="de">Sprechstunden</span><span class="en">Consulting hours</span><strong><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span></strong></div>
-        <div><span class="de">Adresse</span><span class="en">Address</span><strong>Schuppisstrasse 10</strong></div>
+        <div><span class="de">Sprechstunden</span><span class="en">Consulting hours</span><span class="ru">Часы приёма</span><strong><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span><span class="ru">Пн–Пт, 8–17 ч</span></strong></div>
+        <div><span class="de">Adresse</span><span class="en">Address</span><span class="ru">Адрес</span><strong>Schuppisstrasse 10</strong></div>
       </div>
     </div>
     <div class="stage" id="stage">
       <img src="img/warteraum_1600.webp" srcset="img/warteraum_800.webp 800w, img/warteraum_1600.webp 1600w" sizes="(max-width:900px) 100vw, 62vw" width="1600" height="875" alt="Heller Warteraum der Praxis mit Panoramafenstern über St. Gallen" fetchpriority="high">
       <button class="stage-start" type="button" data-inline-tour aria-label="360°-Rundgang starten">
-        <span class="disc"><b>360°</b><span class="de">Rundgang<br>starten</span><span class="en">Start<br>the tour</span></span>
+        <span class="disc"><b>360°</b><span class="de">Rundgang<br>starten</span><span class="en">Start<br>the tour</span><span class="ru">Начать<br>тур</span></span>
       </button>
-      <div class="stage-cap"><strong><span class="de">Sehen Sie sich in der Praxis um</span><span class="en">Look around the practice</span></strong><span class="de">Warteraum im 4. Obergeschoss</span><span class="en">Waiting room on the 4th floor</span></div>
-      <div class="stage-bar"><span><span class="de">360°-Rundgang</span><span class="en">360° tour</span></span><div><a href="https://tourmkr.com/F18wcQOeBb" target="_blank" rel="noopener"><span class="de">Im neuen Fenster</span><span class="en">New window</span></a><button type="button" data-inline-close><span class="de">Schliessen</span><span class="en">Close</span></button></div></div>
+      <div class="stage-cap"><strong><span class="de">Sehen Sie sich in der Praxis um</span><span class="en">Look around the practice</span><span class="ru">Осмотритесь в практике</span></strong><span class="de">Warteraum im 4. Obergeschoss</span><span class="en">Waiting room on the 4th floor</span><span class="ru">Зал ожидания на 4-м этаже</span></div>
+      <div class="stage-bar"><span><span class="de">360°-Rundgang</span><span class="en">360° tour</span><span class="ru">360°-тур</span></span><div><a href="https://tourmkr.com/F18wcQOeBb" target="_blank" rel="noopener"><span class="de">Im neuen Fenster</span><span class="en">New window</span><span class="ru">В новом окне</span></a><button type="button" data-inline-close><span class="de">Schliessen</span><span class="en">Close</span><span class="ru">Закрыть</span></button></div></div>
       <iframe title="360°-Rundgang durch die Praxis" data-src="https://tourmkr.com/F18wcQOeBb" allow="fullscreen; gyroscope; accelerometer" allowfullscreen></iframe>
     </div>
   </div>
@@ -367,43 +372,44 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <section id="termin" aria-labelledby="t-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="t-h"><span class="de">Der direkte Weg zum Termin</span><span class="en">The direct way to an appointment</span></h2>
-      <p><span class="de">Online, per Telefon oder mit einer Nachricht – je nach Anliegen.</span><span class="en">Online, by phone or with a message, depending on what it is about.</span></p>
+      <h2 id="t-h"><span class="de">Der direkte Weg zum Termin</span><span class="en">The direct way to an appointment</span><span class="ru">Самый короткий путь к приёму</span></h2>
+      <p><span class="de">Online, per Telefon oder mit einer Nachricht – je nach Anliegen.</span><span class="en">Online, by phone or with a message, depending on what it is about.</span><span class="ru">Онлайн, по телефону или сообщением — в зависимости от повода.</span></p>
     </div>
     <div class="chooser">
       <div class="opts" role="tablist" aria-label="Anliegen">
-        <button class="opt" type="button" role="tab" id="o1" aria-controls="a1" aria-selected="true"><span class="n">1</span><span><span class="de">Vorsorge oder Jahreskontrolle</span><span class="en">Check-up or annual exam</span></span></button>
-        <button class="opt" type="button" role="tab" id="o2" aria-controls="a2" aria-selected="false" tabindex="-1"><span class="n">2</span><span><span class="de">Schwangerschaft</span><span class="en">Pregnancy</span></span></button>
-        <button class="opt" type="button" role="tab" id="o3" aria-controls="a3" aria-selected="false" tabindex="-1"><span class="n">3</span><span><span class="de">Notfall, dringende Beratung</span><span class="en">Emergency, urgent advice</span></span></button>
-        <button class="opt" type="button" role="tab" id="o4" aria-controls="a4" aria-selected="false" tabindex="-1"><span class="n">4</span><span><span class="de">Frage ausserhalb der Sprechstunde</span><span class="en">Question outside consulting hours</span></span></button>
+        <button class="opt" type="button" role="tab" id="o1" aria-controls="a1" aria-selected="true"><span class="n">1</span><span><span class="de">Vorsorge oder Jahreskontrolle</span><span class="en">Check-up or annual exam</span><span class="ru">Профилактика или ежегодный осмотр</span></span></button>
+        <button class="opt" type="button" role="tab" id="o2" aria-controls="a2" aria-selected="false" tabindex="-1"><span class="n">2</span><span><span class="de">Schwangerschaft</span><span class="en">Pregnancy</span><span class="ru">Беременность</span></span></button>
+        <button class="opt" type="button" role="tab" id="o3" aria-controls="a3" aria-selected="false" tabindex="-1"><span class="n">3</span><span><span class="de">Notfall, dringende Beratung</span><span class="en">Emergency, urgent advice</span><span class="ru">Срочный случай, срочная консультация</span></span></button>
+        <button class="opt" type="button" role="tab" id="o4" aria-controls="a4" aria-selected="false" tabindex="-1"><span class="n">4</span><span><span class="de">Frage ausserhalb der Sprechstunde</span><span class="en">Question outside consulting hours</span><span class="ru">Вопрос вне часов приёма</span></span></button>
       </div>
       <div class="answers">
         <div class="answer" role="tabpanel" id="a1" aria-labelledby="o1">
-          <h3><span class="de">Online-Termin</span><span class="en">Online appointment</span></h3>
-          <p><span class="de">Freie Termine sehen und jederzeit online reservieren.</span><span class="en">See free slots and reserve one online at any time.</span></p>
+          <h3><span class="de">Online-Termin</span><span class="en">Online appointment</span><span class="ru">Онлайн-запись</span></h3>
+          <p><span class="de">Freie Termine sehen und jederzeit online reservieren.</span><span class="en">See free slots and reserve one online at any time.</span><span class="ru">Смотрите свободное время и бронируйте онлайн в любой момент.</span></p>
           <div class="row">
             <a class="btn btn-main de" href="https://www.onedoc.ch/de/widget/8ed4a322588de7a818982a312d3246551ff05227389016e8c7c66e57f92b5cd4" target="_blank" rel="noopener">Freie Termine ansehen</a>
             <a class="btn btn-main en" href="https://www.onedoc.ch/en/widget/8ed4a322588de7a818982a312d3246551ff05227389016e8c7c66e57f92b5cd4" target="_blank" rel="noopener">See free slots</a>
-            <a class="btn btn-line" href="tel:+41712211070"><span class="de">Lieber anrufen</span><span class="en">Prefer to call</span></a>
+            <a class="btn btn-main ru" href="https://www.onedoc.ch/de/widget/8ed4a322588de7a818982a312d3246551ff05227389016e8c7c66e57f92b5cd4" target="_blank" rel="noopener">Свободное время</a>
+            <a class="btn btn-line" href="tel:+41712211070"><span class="de">Lieber anrufen</span><span class="en">Prefer to call</span><span class="ru">Лучше позвонить</span></a>
           </div>
-          <small><span class="de">Termine bitte mindestens 24 Stunden im Voraus absagen.</span><span class="en">Please cancel appointments at least 24 hours in advance.</span></small>
+          <small><span class="de">Termine bitte mindestens 24 Stunden im Voraus absagen.</span><span class="en">Please cancel appointments at least 24 hours in advance.</span><span class="ru">Пожалуйста, отменяйте приём не позднее чем за 24 часа.</span></small>
         </div>
         <div class="answer off" role="tabpanel" id="a2" aria-labelledby="o2" aria-hidden="true">
-          <h3><span class="de">Telefonische Terminvereinbarung</span><span class="en">Appointments by phone</span></h3>
-          <p><span class="de">Schwangerschaftskontrollen und neue Schwangerschafts-Anmeldungen vereinbaren Sie telefonisch.</span><span class="en">Pregnancy check-ups and new pregnancy registrations are arranged by phone.</span></p>
+          <h3><span class="de">Telefonische Terminvereinbarung</span><span class="en">Appointments by phone</span><span class="ru">Запись по телефону</span></h3>
+          <p><span class="de">Schwangerschaftskontrollen und neue Schwangerschafts-Anmeldungen vereinbaren Sie telefonisch.</span><span class="en">Pregnancy check-ups and new pregnancy registrations are arranged by phone.</span><span class="ru">Контроль беременности и постановка на учёт по беременности — по телефону.</span></p>
           <div class="row"><a class="btn btn-main" href="tel:+41712211070" tabindex="-1">071 221 10 70</a></div>
-          <small><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span></small>
+          <small><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span><span class="ru">Пн–Пт, 8–17 ч</span></small>
         </div>
         <div class="answer off" role="tabpanel" id="a3" aria-labelledby="o3" aria-hidden="true">
-          <h3><span class="de">Telefonisch</span><span class="en">By phone</span></h3>
-          <p><span class="de">Notfallkonsultationen und dringende Beratung: Rufen Sie die Praxis an.</span><span class="en">Emergency consultations and urgent advice: call the practice.</span></p>
+          <h3><span class="de">Telefonisch</span><span class="en">By phone</span><span class="ru">По телефону</span></h3>
+          <p><span class="de">Notfallkonsultationen und dringende Beratung: Rufen Sie die Praxis an.</span><span class="en">Emergency consultations and urgent advice: call the practice.</span><span class="ru">Срочные консультации и неотложные вопросы: позвоните в практику.</span></p>
           <div class="row"><a class="btn btn-main" href="tel:+41712211070" tabindex="-1">071 221 10 70</a></div>
-          <small><span class="de">In lebensbedrohlichen Situationen: Notruf 144.</span><span class="en">In a life-threatening situation: emergency number 144.</span></small>
+          <small><span class="de">In lebensbedrohlichen Situationen: Notruf 144.</span><span class="en">In a life-threatening situation: emergency number 144.</span><span class="ru">При угрозе жизни: экстренный номер 144.</span></small>
         </div>
         <div class="answer off" role="tabpanel" id="a4" aria-labelledby="o4" aria-hidden="true">
-          <h3><span class="de">Kontaktformular</span><span class="en">Contact form</span></h3>
-          <p><span class="de">Für Fragen ausserhalb der Sprechstunden ist das Kontaktformular da. Die Praxis meldet sich bei Ihnen.</span><span class="en">For questions outside consulting hours there is the contact form. The practice will get back to you.</span></p>
-          <div class="row"><a class="btn btn-main" href="#kontakt" tabindex="-1"><span class="de">Zum Kontaktformular</span><span class="en">Go to contact form</span></a></div>
+          <h3><span class="de">Kontaktformular</span><span class="en">Contact form</span><span class="ru">Форма обратной связи</span></h3>
+          <p><span class="de">Für Fragen ausserhalb der Sprechstunden ist das Kontaktformular da. Die Praxis meldet sich bei Ihnen.</span><span class="en">For questions outside consulting hours there is the contact form. The practice will get back to you.</span><span class="ru">Для вопросов вне часов приёма есть форма обратной связи. Практика вам ответит.</span></p>
+          <div class="row"><a class="btn btn-main" href="#kontakt" tabindex="-1"><span class="de">Zum Kontaktformular</span><span class="en">Go to contact form</span><span class="ru">К форме обратной связи</span></a></div>
           <small>frauenarztpraxis.filin@hin.ch</small>
         </div>
       </div>
@@ -414,79 +420,79 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <section id="leistungen" aria-labelledby="l-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="l-h"><span class="de">Für jede Phase des Lebens</span><span class="en">For every stage of life</span></h2>
-      <p><span class="de">Von der Mädchensprechstunde bis zu den Wechseljahren – und bei Operationen.</span><span class="en">From the first consultation for girls to the menopause, and for operations.</span></p>
+      <h2 id="l-h"><span class="de">Für jede Phase des Lebens</span><span class="en">For every stage of life</span><span class="ru">Для каждого этапа жизни</span></h2>
+      <p><span class="de">Von der Mädchensprechstunde bis zu den Wechseljahren – und bei Operationen.</span><span class="en">From the first consultation for girls to the menopause, and for operations.</span><span class="ru">От первой консультации для девочек до менопаузы — и при операциях.</span></p>
     </div>
     <div class="phases">
       <div class="tabs" role="tablist" aria-label="Leistungen">
-        <button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1"><span class="de">Junge Frauen</span><span class="en">Young women</span><span class="num">01</span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1"><span class="de">Vorsorge</span><span class="en">Check-ups</span><span class="num">02</span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1"><span class="de">Kinderwunsch</span><span class="en">Trying to conceive</span><span class="num">03</span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1"><span class="de">Schwangerschaft und Geburt</span><span class="en">Pregnancy and birth</span><span class="num">04</span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p5" id="t5" tabindex="-1"><span class="de">Brust</span><span class="en">Breast</span><span class="num">05</span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p6" id="t6" tabindex="-1"><span class="de">Wechseljahre</span><span class="en">Menopause</span><span class="num">06</span></button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p7" id="t7" tabindex="-1"><span class="de">Operationen</span><span class="en">Surgery</span><span class="num">07</span></button>
+        <button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1"><span class="de">Junge Frauen</span><span class="en">Young women</span><span class="ru">Девушки</span><span class="num">01</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1"><span class="de">Vorsorge</span><span class="en">Check-ups</span><span class="ru">Профилактика</span><span class="num">02</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1"><span class="de">Kinderwunsch</span><span class="en">Trying to conceive</span><span class="ru">Планирование беременности</span><span class="num">03</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1"><span class="de">Schwangerschaft und Geburt</span><span class="en">Pregnancy and birth</span><span class="ru">Беременность и роды</span><span class="num">04</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p5" id="t5" tabindex="-1"><span class="de">Brust</span><span class="en">Breast</span><span class="ru">Грудь</span><span class="num">05</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p6" id="t6" tabindex="-1"><span class="de">Wechseljahre</span><span class="en">Menopause</span><span class="ru">Менопауза</span><span class="num">06</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p7" id="t7" tabindex="-1"><span class="de">Operationen</span><span class="en">Surgery</span><span class="ru">Операции</span><span class="num">07</span></button>
       </div>
       <div>
         <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
-          <h3><span class="de">Junge Frauen</span><span class="en">Young women</span></h3>
+          <h3><span class="de">Junge Frauen</span><span class="en">Young women</span><span class="ru">Девушки</span></h3>
           <ul>
-            <li><span class="de">Mädchensprechstunde</span><span class="en">Consultations for girls</span></li>
-            <li><span class="de">HPV-Impfung</span><span class="en">HPV vaccination</span></li>
-            <li><span class="de">Beratung bei Verhütungsfragen</span><span class="en">Contraception advice</span></li>
+            <li><span class="de">Mädchensprechstunde</span><span class="en">Consultations for girls</span><span class="ru">Консультации для девочек</span></li>
+            <li><span class="de">HPV-Impfung</span><span class="en">HPV vaccination</span><span class="ru">Вакцинация от ВПЧ</span></li>
+            <li><span class="de">Beratung bei Verhütungsfragen</span><span class="en">Contraception advice</span><span class="ru">Консультация по контрацепции</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-          <h3><span class="de">Vorsorge</span><span class="en">Check-ups</span></h3>
+          <h3><span class="de">Vorsorge</span><span class="en">Check-ups</span><span class="ru">Профилактика</span></h3>
           <ul>
-            <li><span class="de">Gynäkologische Routinekontrollen</span><span class="en">Routine gynaecological check-ups</span></li>
-            <li><span class="de">Gynäkologische Jahreskontrollen</span><span class="en">Annual gynaecological examinations</span></li>
-            <li><span class="de">Untersuchung zur Früherkennung</span><span class="en">Early-detection examination</span></li>
-            <li><span class="de">Behandlung gynäkologischer Beschwerden</span><span class="en">Treatment of gynaecological complaints</span></li>
-            <li><span class="de">Notfallkonsultationen und dringende Beratung</span><span class="en">Emergency consultations and urgent advice</span></li>
+            <li><span class="de">Gynäkologische Routinekontrollen</span><span class="en">Routine gynaecological check-ups</span><span class="ru">Плановые гинекологические осмотры</span></li>
+            <li><span class="de">Gynäkologische Jahreskontrollen</span><span class="en">Annual gynaecological examinations</span><span class="ru">Ежегодные гинекологические осмотры</span></li>
+            <li><span class="de">Untersuchung zur Früherkennung</span><span class="en">Early-detection examination</span><span class="ru">Обследование для раннего выявления</span></li>
+            <li><span class="de">Behandlung gynäkologischer Beschwerden</span><span class="en">Treatment of gynaecological complaints</span><span class="ru">Лечение гинекологических жалоб</span></li>
+            <li><span class="de">Notfallkonsultationen und dringende Beratung</span><span class="en">Emergency consultations and urgent advice</span><span class="ru">Срочные консультации и неотложные вопросы</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
-          <h3><span class="de">Kinderwunsch</span><span class="en">Trying to conceive</span></h3>
+          <h3><span class="de">Kinderwunsch</span><span class="en">Trying to conceive</span><span class="ru">Планирование беременности</span></h3>
           <ul>
-            <li><span class="de">Familienplanung</span><span class="en">Family planning</span></li>
-            <li><span class="de">Abklärung und Behandlung der Kinderlosigkeit</span><span class="en">Assessment and treatment of infertility</span></li>
-            <li><span class="de">Hormonsprechstunde Kinderwunsch</span><span class="en">Hormone consultation for fertility</span></li>
+            <li><span class="de">Familienplanung</span><span class="en">Family planning</span><span class="ru">Планирование семьи</span></li>
+            <li><span class="de">Abklärung und Behandlung der Kinderlosigkeit</span><span class="en">Assessment and treatment of infertility</span><span class="ru">Обследование и лечение бесплодия</span></li>
+            <li><span class="de">Hormonsprechstunde Kinderwunsch</span><span class="en">Hormone consultation for fertility</span><span class="ru">Гормональная консультация при планировании беременности</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
-          <h3><span class="de">Schwangerschaft und Geburt</span><span class="en">Pregnancy and birth</span></h3>
+          <h3><span class="de">Schwangerschaft und Geburt</span><span class="en">Pregnancy and birth</span><span class="ru">Беременность и роды</span></h3>
           <ul>
-            <li><span class="de">Gesamte Schwangerschaftsbetreuung</span><span class="en">Complete pregnancy care</span></li>
-            <li><span class="de">Gynäkologische und geburtshilfliche Ultraschalluntersuchungen</span><span class="en">Gynaecological and obstetric ultrasound</span></li>
-            <li><span class="de">Betreuung und Begleitung bei der Geburt</span><span class="en">Care and support during birth</span></li>
+            <li><span class="de">Gesamte Schwangerschaftsbetreuung</span><span class="en">Complete pregnancy care</span><span class="ru">Полное ведение беременности</span></li>
+            <li><span class="de">Gynäkologische und geburtshilfliche Ultraschalluntersuchungen</span><span class="en">Gynaecological and obstetric ultrasound</span><span class="ru">Гинекологическое и акушерское УЗИ</span></li>
+            <li><span class="de">Betreuung und Begleitung bei der Geburt</span><span class="en">Care and support during birth</span><span class="ru">Сопровождение и поддержка при родах</span></li>
           </ul>
-          <p class="where"><span class="de">Geburten: HOCH Health Ostschweiz, Spital Wil</span><span class="en">Births: HOCH Health Ostschweiz, Wil Hospital</span></p>
+          <p class="where"><span class="de">Geburten: HOCH Health Ostschweiz, Spital Wil</span><span class="en">Births: HOCH Health Ostschweiz, Wil Hospital</span><span class="ru">Роды: HOCH Health Ostschweiz, больница Виль</span></p>
         </div>
         <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
-          <h3><span class="de">Brust</span><span class="en">Breast</span></h3>
+          <h3><span class="de">Brust</span><span class="en">Breast</span><span class="ru">Грудь</span></h3>
           <ul>
-            <li><span class="de">Brustbeschwerden</span><span class="en">Breast complaints</span></li>
-            <li><span class="de">Abklärung und Behandlung bei Brusterkrankungen</span><span class="en">Assessment and treatment of breast conditions</span></li>
-            <li><span class="de">Ultraschalluntersuchungen der Brust</span><span class="en">Breast ultrasound</span></li>
-            <li><span class="de">Tumornachsorge</span><span class="en">Follow-up care after cancer</span></li>
+            <li><span class="de">Brustbeschwerden</span><span class="en">Breast complaints</span><span class="ru">Жалобы, связанные с грудью</span></li>
+            <li><span class="de">Abklärung und Behandlung bei Brusterkrankungen</span><span class="en">Assessment and treatment of breast conditions</span><span class="ru">Обследование и лечение заболеваний груди</span></li>
+            <li><span class="de">Ultraschalluntersuchungen der Brust</span><span class="en">Breast ultrasound</span><span class="ru">УЗИ груди</span></li>
+            <li><span class="de">Tumornachsorge</span><span class="en">Follow-up care after cancer</span><span class="ru">Наблюдение после онкологического лечения</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
-          <h3><span class="de">Wechseljahre</span><span class="en">Menopause</span></h3>
+          <h3><span class="de">Wechseljahre</span><span class="en">Menopause</span><span class="ru">Менопауза</span></h3>
           <ul>
-            <li><span class="de">Beratung und Behandlung in der Menopause</span><span class="en">Menopause advice and treatment</span></li>
-            <li><span class="de">Hormonersatztherapie</span><span class="en">Hormone replacement therapy</span></li>
+            <li><span class="de">Beratung und Behandlung in der Menopause</span><span class="en">Menopause advice and treatment</span><span class="ru">Консультации и лечение в менопаузе</span></li>
+            <li><span class="de">Hormonersatztherapie</span><span class="en">Hormone replacement therapy</span><span class="ru">Заместительная гормональная терапия</span></li>
           </ul>
         </div>
         <div class="panel" role="tabpanel" id="p7" aria-labelledby="t7" hidden>
-          <h3><span class="de">Operationen</span><span class="en">Surgery</span></h3>
+          <h3><span class="de">Operationen</span><span class="en">Surgery</span><span class="ru">Операции</span></h3>
           <ul>
-            <li><span class="de">Laparoskopische Operationen</span><span class="en">Laparoscopic surgery</span></li>
-            <li><span class="de">Hysteroskopische Operationen</span><span class="en">Hysteroscopic surgery</span></li>
-            <li><span class="de">Operationen bei Inkontinenz</span><span class="en">Surgery for incontinence</span></li>
+            <li><span class="de">Laparoskopische Operationen</span><span class="en">Laparoscopic surgery</span><span class="ru">Лапароскопические операции</span></li>
+            <li><span class="de">Hysteroskopische Operationen</span><span class="en">Hysteroscopic surgery</span><span class="ru">Гистероскопические операции</span></li>
+            <li><span class="de">Operationen bei Inkontinenz</span><span class="en">Surgery for incontinence</span><span class="ru">Операции при недержании</span></li>
           </ul>
-          <p class="where"><span class="de">Bei Operationen betreut Sie die Praxis in der Thurklinik Niederuzwil und im Spital Wil (HOCH Health Ostschweiz).</span><span class="en">For operations, the practice cares for you at the Thurklinik in Niederuzwil and at Wil Hospital (HOCH Health Ostschweiz).</span></p>
+          <p class="where"><span class="de">Bei Operationen betreut Sie die Praxis in der Thurklinik Niederuzwil und im Spital Wil (HOCH Health Ostschweiz).</span><span class="en">For operations, the practice cares for you at the Thurklinik in Niederuzwil and at Wil Hospital (HOCH Health Ostschweiz).</span><span class="ru">При операциях практика ведёт вас в клинике Thurklinik в Нидеруцвиле и в больнице Виль (HOCH Health Ostschweiz).</span></p>
         </div>
       </div>
     </div>
@@ -505,16 +511,16 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
         </svg>
     </figure>
     <div class="geb-txt">
-      <h2 id="g-h"><span class="de">Der schönste Moment</span><span class="en">The most beautiful moment</span></h2>
-      <p class="geb-q"><span class="de">«Als Frauenärztin darf ich mich mit dem schönsten Moment im Leben von Eltern beschäftigen: der Geburt ihres Kindes.»</span><span class="en">“As a gynaecologist, I get to be part of the most beautiful moment in parents’ lives: the birth of their child.”</span></p>
+      <h2 id="g-h"><span class="de">Der schönste Moment</span><span class="en">The most beautiful moment</span><span class="ru">Самый прекрасный момент</span></h2>
+      <p class="geb-q"><span class="de">«Als Frauenärztin darf ich mich mit dem schönsten Moment im Leben von Eltern beschäftigen: der Geburt ihres Kindes.»</span><span class="en">“As a gynaecologist, I get to be part of the most beautiful moment in parents’ lives: the birth of their child.”</span><span class="ru">«Как врач-гинеколог я могу быть рядом в самый прекрасный момент в жизни родителей — при рождении их ребёнка.»</span></p>
       <ul class="geb-list">
-        <li><b><span class="de">Mutter-Kind-Konzept</span><span class="en">Mother-and-child concept</span></b><span class="de">nach dem Motto «individuell und sicher»</span><span class="en">guided by the motto “individual and safe”</span></li>
-        <li><b><span class="de">Das Kind zuerst</span><span class="en">The child first</span></b><span class="de">Sicherheit und Wohl des Kindes haben oberste Priorität</span><span class="en">the child’s safety and wellbeing come first</span></li>
-        <li><b><span class="de">Natürliche Geburt</span><span class="en">Natural birth</span></b><span class="de">liegt Frau Dr. Filin sehr am Herzen</span><span class="en">is very close to Dr Filin’s heart</span></li>
+        <li><b><span class="de">Mutter-Kind-Konzept</span><span class="en">Mother-and-child concept</span><span class="ru">Концепция «мать и дитя»</span></b><span class="de">nach dem Motto «individuell und sicher»</span><span class="en">guided by the motto “individual and safe”</span><span class="ru">по девизу «индивидуально и безопасно»</span></li>
+        <li><b><span class="de">Das Kind zuerst</span><span class="en">The child first</span><span class="ru">Ребёнок прежде всего</span></b><span class="de">Sicherheit und Wohl des Kindes haben oberste Priorität</span><span class="en">the child’s safety and wellbeing come first</span><span class="ru">безопасность и благополучие ребёнка — главный приоритет</span></li>
+        <li><b><span class="de">Natürliche Geburt</span><span class="en">Natural birth</span><span class="ru">Естественные роды</span></b><span class="de">liegt Frau Dr. Filin sehr am Herzen</span><span class="en">is very close to Dr Filin’s heart</span><span class="ru">особенно близки сердцу д-ра Филин</span></li>
       </ul>
       <figure class="geb-photo">
         <img src="img/bildwand_600.webp" srcset="img/bildwand_600.webp 600w, img/bildwand_1200.webp 1200w" sizes="(max-width:900px) 100vw, 320px" width="600" height="587" loading="lazy" alt="Linienbild einer werdenden Mutter und ein Aquarell an der Wand der Praxis">
-        <figcaption><span class="de">So hängt es an der Wand der Praxis.</span><span class="en">As it hangs on the practice wall.</span></figcaption>
+        <figcaption><span class="de">So hängt es an der Wand der Praxis.</span><span class="en">As it hangs on the practice wall.</span><span class="ru">Так это висит на стене в практике.</span></figcaption>
       </figure>
     </div>
   </div>
@@ -523,26 +529,26 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <section id="rundgang" aria-labelledby="r-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="r-h"><span class="de">Die Praxis im 4. Obergeschoss</span><span class="en">The practice on the 4th floor</span></h2>
-      <p><span class="de">Viel Licht, grosse Fenster, Blick über die Stadt. Ein Klick auf ein Bild öffnet den 360°-Rundgang.</span><span class="en">Lots of light, large windows, a view over the city. Click a picture to open the 360° tour.</span></p>
+      <h2 id="r-h"><span class="de">Die Praxis im 4. Obergeschoss</span><span class="en">The practice on the 4th floor</span><span class="ru">Практика на 4-м этаже</span></h2>
+      <p><span class="de">Viel Licht, grosse Fenster, Blick über die Stadt. Ein Klick auf ein Bild öffnet den 360°-Rundgang.</span><span class="en">Lots of light, large windows, a view over the city. Click a picture to open the 360° tour.</span><span class="ru">Много света, большие окна, вид на город. Клик по фото открывает 360°-тур.</span></p>
     </div>
     <div class="rooms">
       <button class="room" type="button" data-tour>
         <img src="img/anmeldung_800.webp" srcset="img/anmeldung_800.webp 800w, img/anmeldung_1600.webp 1600w" sizes="(max-width:900px) 100vw, 33vw" width="800" height="370" loading="lazy" alt="Anmeldung der Frauenarztpraxis">
-        <span class="cap"><span class="de">Anmeldung</span><span class="en">Reception</span><i>360°</i></span>
+        <span class="cap"><span class="de">Anmeldung</span><span class="en">Reception</span><span class="ru">Регистратура</span><i>360°</i></span>
       </button>
       <button class="room" type="button" data-tour>
         <img src="img/sprechzimmer_800.webp" srcset="img/sprechzimmer_800.webp 800w, img/sprechzimmer_1600.webp 1600w" sizes="(max-width:900px) 100vw, 33vw" width="800" height="350" loading="lazy" alt="Sprechzimmer mit Schreibtisch">
-        <span class="cap"><span class="de">Sprechzimmer</span><span class="en">Consulting room</span><i>360°</i></span>
+        <span class="cap"><span class="de">Sprechzimmer</span><span class="en">Consulting room</span><span class="ru">Кабинет для бесед</span><i>360°</i></span>
       </button>
       <button class="room" type="button" data-tour>
         <img src="img/fensterplatz_800.webp" srcset="img/fensterplatz_800.webp 800w, img/fensterplatz_1600.webp 1600w" sizes="(max-width:900px) 100vw, 33vw" width="800" height="573" loading="lazy" alt="Untersuchungszimmer mit grossem Fenster">
-        <span class="cap"><span class="de">Untersuchungszimmer</span><span class="en">Examination room</span><i>360°</i></span>
+        <span class="cap"><span class="de">Untersuchungszimmer</span><span class="en">Examination room</span><span class="ru">Смотровой кабинет</span><i>360°</i></span>
       </button>
     </div>
     <div class="tour-cta">
-      <button class="btn btn-main" type="button" data-tour><span class="de">360°-Rundgang öffnen</span><span class="en">Open the 360° tour</span></button>
-      <p><span class="de">Die Praxis ist rollstuhlgängig.</span><span class="en">The practice is wheelchair accessible.</span></p>
+      <button class="btn btn-main" type="button" data-tour><span class="de">360°-Rundgang öffnen</span><span class="en">Open the 360° tour</span><span class="ru">Открыть 360°-тур</span></button>
+      <p><span class="de">Die Praxis ist rollstuhlgängig.</span><span class="en">The practice is wheelchair accessible.</span><span class="ru">Практика доступна для инвалидных колясок.</span></p>
     </div>
   </div>
 </section>
@@ -552,38 +558,38 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
     <div>
       <div class="card-dr">
         <img src="img/dr-filin.webp" width="162" height="196" alt="Dr. med. Svitlana Filin" loading="lazy">
-        <div><b>Dr. med. Svitlana Filin</b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe, speziell operative Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics, with a focus on gynaecological surgery and obstetrics</span></div>
+        <div><b>Dr. med. Svitlana Filin</b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe, speziell operative Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics, with a focus on gynaecological surgery and obstetrics</span><span class="ru">Специалист по гинекологии и акушерству, особенно оперативной гинекологии и акушерству</span></div>
       </div>
-      <blockquote><span class="de">«Als Mutter einer Tochter kann ich mich umfassend in die Situation von werdenden Müttern versetzen.»</span><span class="en">“As the mother of a daughter, I can fully put myself in the place of mothers-to-be.”</span></blockquote>
+      <blockquote><span class="de">«Als Mutter einer Tochter kann ich mich umfassend in die Situation von werdenden Müttern versetzen.»</span><span class="en">“As the mother of a daughter, I can fully put myself in the place of mothers-to-be.”</span><span class="ru">«Как мама дочери я хорошо понимаю, что чувствуют будущие мамы.»</span></blockquote>
     </div>
     <div>
-      <h2 id="d-h" style="margin-bottom:28px"><span class="de">Frau Dr. Filin</span><span class="en">Dr Svitlana Filin</span></h2>
+      <h2 id="d-h" style="margin-bottom:28px"><span class="de">Frau Dr. Filin</span><span class="en">Dr Svitlana Filin</span><span class="ru">Д-р Светлана Филин</span></h2>
       <div class="facts">
-        <div class="fact"><strong><span class="de">Seit 2017</span><span class="en">Since 2017</span></strong><p><span class="de">eigene Frauenarztpraxis in St. Gallen</span><span class="en">her own gynaecology practice in St. Gallen</span></p></div>
-        <div class="fact"><strong><span class="de">Minimalinvasiv</span><span class="en">Minimally invasive</span></strong><p><span class="de">ihre Stärke in der operativen Gynäkologie</span><span class="en">her strength in gynaecological surgery</span></p></div>
-        <div class="fact"><strong><span class="de">Spital Wil</span><span class="en">Wil Hospital</span></strong><p><span class="de">Geburten und Operationen, HOCH Health Ostschweiz</span><span class="en">births and operations, HOCH Health Ostschweiz</span></p></div>
-        <div class="fact"><strong>Thurklinik</strong><p><span class="de">Operationen in Niederuzwil</span><span class="en">operations in Niederuzwil</span></p></div>
+        <div class="fact"><strong><span class="de">Seit 2017</span><span class="en">Since 2017</span><span class="ru">С 2017 года</span></strong><p><span class="de">eigene Frauenarztpraxis in St. Gallen</span><span class="en">her own gynaecology practice in St. Gallen</span><span class="ru">собственная гинекологическая практика в Санкт-Галлене</span></p></div>
+        <div class="fact"><strong><span class="de">Minimalinvasiv</span><span class="en">Minimally invasive</span><span class="ru">Малоинвазивно</span></strong><p><span class="de">ihre Stärke in der operativen Gynäkologie</span><span class="en">her strength in gynaecological surgery</span><span class="ru">её сильная сторона в оперативной гинекологии</span></p></div>
+        <div class="fact"><strong><span class="de">Spital Wil</span><span class="en">Wil Hospital</span><span class="ru">Больница Виль</span></strong><p><span class="de">Geburten und Operationen, HOCH Health Ostschweiz</span><span class="en">births and operations, HOCH Health Ostschweiz</span><span class="ru">роды и операции, HOCH Health Ostschweiz</span></p></div>
+        <div class="fact"><strong>Thurklinik</strong><p><span class="de">Operationen in Niederuzwil</span><span class="en">operations in Niederuzwil</span><span class="ru">операции в Нидеруцвиле</span></p></div>
       </div>
     </div>
   </div>
   <div class="wrap cv">
-    <button class="cv-btn" type="button" aria-expanded="false" aria-controls="cv-body"><span class="de">Werdegang anzeigen</span><span class="en">Show CV</span><i aria-hidden="true">+</i></button>
+    <button class="cv-btn" type="button" aria-expanded="false" aria-controls="cv-body"><span class="de">Werdegang anzeigen</span><span class="en">Show CV</span><span class="ru">Показать карьеру</span><i aria-hidden="true">+</i></button>
     <div class="cv-body" id="cv-body">
       <div class="cv-in">
         <ol class="cv-l">
-          <li><span><span class="de">seit Okt. 2025</span><span class="en">since Oct 2025</span></span><div><b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics</span></b>, HOCH Spital Wil <span class="de">und</span><span class="en">and</span> Thurklinik AG</div></li>
-          <li><span><span class="de">Jan. 2017</span><span class="en">Jan 2017</span></span><div><b><span class="de">Eigene Praxis</span><span class="en">Her own practice</span></b>, St. Gallen</div></li>
-          <li><span>2017–2025</span><div><b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics</span></b>, Klinik Stephanshorn</div></li>
-          <li><span>2015–2016</span><div><b><span class="de">Leitende Ärztin</span><span class="en">Senior consultant</span></b>, <span class="de">Frauenklinik Spital SRO, Langenthal</span><span class="en">women’s clinic, SRO Hospital, Langenthal</span></div></li>
-          <li><span>2012–2014</span><div><b><span class="de">Oberärztin Gynäkologie und Geburtshilfe</span><span class="en">Consultant, gynaecology and obstetrics</span></b>, Helios-Klinik Hünfeld (DE)</div></li>
-          <li><span>2012</span><div><b><span class="de">Oberärztin</span><span class="en">Consultant</span></b>, <span class="de">Perinatalzentrum, Caritas-Krankenhaus Bad Mergentheim (DE)</span><span class="en">perinatal centre, Caritas Hospital Bad Mergentheim (DE)</span></div></li>
+          <li><span><span class="de">seit Okt. 2025</span><span class="en">since Oct 2025</span><span class="ru">с окт. 2025</span></span><div><b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics</span><span class="ru">Специалист по гинекологии и акушерству</span></b>, HOCH Spital Wil <span class="de">und</span><span class="en">and</span><span class="ru">и</span> Thurklinik AG</div></li>
+          <li><span><span class="de">Jan. 2017</span><span class="en">Jan 2017</span><span class="ru">янв. 2017</span></span><div><b><span class="de">Eigene Praxis</span><span class="en">Her own practice</span><span class="ru">Собственная практика</span></b>, St. Gallen</div></li>
+          <li><span>2017–2025</span><div><b><span class="de">Fachärztin für Gynäkologie und Geburtshilfe</span><span class="en">Specialist in gynaecology and obstetrics</span><span class="ru">Специалист по гинекологии и акушерству</span></b>, Klinik Stephanshorn</div></li>
+          <li><span>2015–2016</span><div><b><span class="de">Leitende Ärztin</span><span class="en">Senior consultant</span><span class="ru">Ведущий врач</span></b>, <span class="de">Frauenklinik Spital SRO, Langenthal</span><span class="en">women’s clinic, SRO Hospital, Langenthal</span><span class="ru">женская клиника, больница SRO, Лангенталь</span></div></li>
+          <li><span>2012–2014</span><div><b><span class="de">Oberärztin Gynäkologie und Geburtshilfe</span><span class="en">Consultant, gynaecology and obstetrics</span><span class="ru">Старший врач, гинекология и акушерство</span></b>, <span class="de">Helios-Klinik Hünfeld (DE)</span><span class="en">Helios Clinic Hünfeld (DE)</span><span class="ru">клиника Helios, Хюнфельд (DE)</span></div></li>
+          <li><span>2012</span><div><b><span class="de">Oberärztin</span><span class="en">Consultant</span><span class="ru">Старший врач</span></b>, <span class="de">Perinatalzentrum, Caritas-Krankenhaus Bad Mergentheim (DE)</span><span class="en">perinatal centre, Caritas Hospital Bad Mergentheim (DE)</span><span class="ru">перинатальный центр, больница Caritas, Бад-Мергентхайм (DE)</span></div></li>
         </ol>
         <ol class="cv-r">
-          <li><span>2007–2011</span><div><b><span class="de">Assistenzärztin</span><span class="en">Resident doctor</span></b>, <span class="de">Frauenklinik, Klinikum Fichtelgebirge, Marktredwitz (DE)</span><span class="en">women’s clinic, Klinikum Fichtelgebirge, Marktredwitz (DE)</span></div></li>
-          <li><span>2005–2006</span><div><b><span class="de">Weiterbildung zur Fachärztin</span><span class="en">Specialist training</span></b>, <span class="de">Evangelisches Krankenhaus Regensburg (DE)</span><span class="en">Evangelisches Krankenhaus, Regensburg (DE)</span></div></li>
-          <li><span>2005</span><div><b><span class="de">Ärztin</span><span class="en">Doctor</span></b>, <span class="de">Chirurgische Abteilung, Klinikum Lahr, und T.V.W. Panorama, Lahr (DE)</span><span class="en">surgical department, Klinikum Lahr, and T.V.W. Panorama, Lahr (DE)</span></div></li>
-          <li><span>2004–2005</span><div><b><span class="de">Lehrgang mit ärztlichem Praktikum</span><span class="en">Course with clinical placement</span></b>, VIA Institut, Nürnberg (DE)</div></li>
-          <li><span>1998–2001</span><div><b><span class="de">Ärztin, Gynäkologie und Geburtshilfe</span><span class="en">Doctor, gynaecology and obstetrics</span></b>, <span class="de">Zentralkrankenhaus Uschhorod (UA)</span><span class="en">Central Hospital, Uzhhorod (UA)</span></div></li>
+          <li><span>2007–2011</span><div><b><span class="de">Assistenzärztin</span><span class="en">Resident doctor</span><span class="ru">Врач-ассистент</span></b>, <span class="de">Frauenklinik, Klinikum Fichtelgebirge, Marktredwitz (DE)</span><span class="en">women’s clinic, Klinikum Fichtelgebirge, Marktredwitz (DE)</span><span class="ru">женская клиника, Klinikum Fichtelgebirge, Марктредвиц (DE)</span></div></li>
+          <li><span>2005–2006</span><div><b><span class="de">Weiterbildung zur Fachärztin</span><span class="en">Specialist training</span><span class="ru">Специализация</span></b>, <span class="de">Evangelisches Krankenhaus Regensburg (DE)</span><span class="en">Evangelisches Krankenhaus, Regensburg (DE)</span><span class="ru">Evangelisches Krankenhaus, Регенсбург (DE)</span></div></li>
+          <li><span>2005</span><div><b><span class="de">Ärztin</span><span class="en">Doctor</span><span class="ru">Врач</span></b>, <span class="de">Chirurgische Abteilung, Klinikum Lahr, und T.V.W. Panorama, Lahr (DE)</span><span class="en">surgical department, Klinikum Lahr, and T.V.W. Panorama, Lahr (DE)</span><span class="ru">хирургическое отделение, Klinikum Lahr, и T.V.W. Panorama, Лар (DE)</span></div></li>
+          <li><span>2004–2005</span><div><b><span class="de">Lehrgang mit ärztlichem Praktikum</span><span class="en">Course with clinical placement</span><span class="ru">Курс с врачебной практикой</span></b>, <span class="de">VIA Institut, Nürnberg (DE)</span><span class="en">VIA Institut, Nuremberg (DE)</span><span class="ru">VIA Institut, Нюрнберг (DE)</span></div></li>
+          <li><span>1998–2001</span><div><b><span class="de">Ärztin, Gynäkologie und Geburtshilfe</span><span class="en">Doctor, gynaecology and obstetrics</span><span class="ru">Врач, гинекология и акушерство</span></b>, <span class="de">Zentralkrankenhaus Uschhorod (UA)</span><span class="en">Central Hospital, Uzhhorod (UA)</span><span class="ru">Центральная больница, Ужгород (UA)</span></div></li>
         </ol>
       </div>
     </div>
@@ -593,12 +599,12 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <section id="team" aria-labelledby="tm-h">
   <div class="wrap team">
     <div>
-      <h2 id="tm-h"><span class="de">Am Telefon und am Empfang</span><span class="en">On the phone and at reception</span></h2>
-      <p style="margin-top:16px;font-size:1.1rem"><span class="de">Die Praxisassistentinnen sind Ihre ersten Ansprechpartnerinnen.</span><span class="en">The practice assistants are your first point of contact.</span></p>
+      <h2 id="tm-h"><span class="de">Am Telefon und am Empfang</span><span class="en">On the phone and at reception</span><span class="ru">По телефону и на ресепшене</span></h2>
+      <p style="margin-top:16px;font-size:1.1rem"><span class="de">Die Praxisassistentinnen sind Ihre ersten Ansprechpartnerinnen.</span><span class="en">The practice assistants are your first point of contact.</span><span class="ru">Ассистентки практики — первые, к кому вы обращаетесь.</span></p>
     </div>
     <div class="names">
-      <div class="name"><b>Florentina Shala</b><span class="de">Dipl. Medizinische Praxisassistentin</span><span class="en">Certified medical practice assistant</span></div>
-      <div class="name"><b>Lorena Zepackic</b><span class="de">Dipl. Medizinische Praxisassistentin</span><span class="en">Certified medical practice assistant</span></div>
+      <div class="name"><b>Florentina Shala</b><span class="de">Dipl. Medizinische Praxisassistentin</span><span class="en">Certified medical practice assistant</span><span class="ru">Дипломированная медицинская ассистентка</span></div>
+      <div class="name"><b>Lorena Zepackic</b><span class="de">Dipl. Medizinische Praxisassistentin</span><span class="en">Certified medical practice assistant</span><span class="ru">Дипломированная медицинская ассистентка</span></div>
     </div>
   </div>
 </section>
@@ -606,23 +612,23 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <section id="anfahrt" aria-labelledby="w-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="w-h"><span class="de">So finden Sie die Praxis</span><span class="en">How to find the practice</span></h2>
+      <h2 id="w-h"><span class="de">So finden Sie die Praxis</span><span class="en">How to find the practice</span><span class="ru">Как найти практику</span></h2>
       <p>Schuppisstrasse 10, 9016 St. Gallen</p>
     </div>
     <div class="way">
       <div style="display:flex;flex-direction:column">
         <div class="routes">
-          <div class="route"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="4" width="20" height="20" rx="3"/><path d="M6 15h20M10 24v4M22 24v4"/><circle cx="11" cy="19.5" r="1.2"/><circle cx="21" cy="19.5" r="1.2"/></svg><div><b><span class="de">Mit dem Bus</span><span class="en">By bus</span></b><p><span class="de">Ab Bahnhof St. Gallen Nord mit der Linie 9 bis «Schuppis Nord», dann eine Gehminute. Die Busse fahren alle 20 Minuten.</span><span class="en">From St. Gallen Nord station take bus 9 to “Schuppis Nord”, then a one-minute walk. Buses run every 20 minutes.</span></p></div></div>
-          <div class="route"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 20l2.5-7.5A3 3 0 0 1 10.3 10.5h11.4a3 3 0 0 1 2.8 2l2.5 7.5v5H5z"/><circle cx="10" cy="21" r="1.4"/><circle cx="22" cy="21" r="1.4"/></svg><div><b><span class="de">Mit dem Auto</span><span class="en">By car</span></b><p><span class="de">Autobahnausfahrt 83 «St. Gallen-Neudorf». Kostenlose Parkplätze in der Tiefgarage, die Einfahrt liegt hinter dem Ärztehaus.</span><span class="en">Motorway exit 83 “St. Gallen-Neudorf”. Free parking in the underground garage; the entrance is behind the medical building.</span></p></div></div>
-          <div class="route"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="15" cy="6" r="2.2"/><path d="M15 9v8h7l3 7M15 13h6"/><path d="M12 14.5a7 7 0 1 0 9 9"/></svg><div><b><span class="de">Rollstuhlgängig</span><span class="en">Wheelchair accessible</span></b><p><span class="de">Die Praxis liegt im 4. Obergeschoss.</span><span class="en">The practice is on the 4th floor.</span></p></div></div>
+          <div class="route"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="4" width="20" height="20" rx="3"/><path d="M6 15h20M10 24v4M22 24v4"/><circle cx="11" cy="19.5" r="1.2"/><circle cx="21" cy="19.5" r="1.2"/></svg><div><b><span class="de">Mit dem Bus</span><span class="en">By bus</span><span class="ru">На автобусе</span></b><p><span class="de">Ab Bahnhof St. Gallen Nord mit der Linie 9 bis «Schuppis Nord», dann eine Gehminute. Die Busse fahren alle 20 Minuten.</span><span class="en">From St. Gallen Nord station take bus 9 to “Schuppis Nord”, then a one-minute walk. Buses run every 20 minutes.</span><span class="ru">От вокзала St. Gallen Nord автобусом № 9 до остановки «Schuppis Nord», дальше минута пешком. Автобусы ходят каждые 20 минут.</span></p></div></div>
+          <div class="route"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 20l2.5-7.5A3 3 0 0 1 10.3 10.5h11.4a3 3 0 0 1 2.8 2l2.5 7.5v5H5z"/><circle cx="10" cy="21" r="1.4"/><circle cx="22" cy="21" r="1.4"/></svg><div><b><span class="de">Mit dem Auto</span><span class="en">By car</span><span class="ru">На машине</span></b><p><span class="de">Autobahnausfahrt 83 «St. Gallen-Neudorf». Kostenlose Parkplätze in der Tiefgarage, die Einfahrt liegt hinter dem Ärztehaus.</span><span class="en">Motorway exit 83 “St. Gallen-Neudorf”. Free parking in the underground garage; the entrance is behind the medical building.</span><span class="ru">Съезд с автобана 83 «St. Gallen-Neudorf». Бесплатная подземная парковка, въезд — за медицинским центром.</span></p></div></div>
+          <div class="route"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="15" cy="6" r="2.2"/><path d="M15 9v8h7l3 7M15 13h6"/><path d="M12 14.5a7 7 0 1 0 9 9"/></svg><div><b><span class="de">Rollstuhlgängig</span><span class="en">Wheelchair accessible</span><span class="ru">Доступно для колясок</span></b><p><span class="de">Die Praxis liegt im 4. Obergeschoss.</span><span class="en">The practice is on the 4th floor.</span><span class="ru">Практика находится на 4-м этаже.</span></p></div></div>
         </div>
-        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Schuppisstrasse+10,+9016+St.+Gallen" target="_blank" rel="noopener"><span class="de">Route planen</span><span class="en">Plan your route</span></a>
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Schuppisstrasse+10,+9016+St.+Gallen" target="_blank" rel="noopener"><span class="de">Route planen</span><span class="en">Plan your route</span><span class="ru">Проложить маршрут</span></a>
       </div>
       <div class="map" id="map">
         <div class="map-ph">
           <strong>Schuppisstrasse 10<br>9016 St. Gallen</strong>
-          <button class="btn btn-main" type="button" id="map-load"><span class="de">Karte anzeigen</span><span class="en">Show map</span></button>
-          <p><span class="de">Die Karte wird erst nach dem Klick von Google Maps geladen.</span><span class="en">The map is only loaded from Google Maps after you click.</span></p>
+          <button class="btn btn-main" type="button" id="map-load"><span class="de">Karte anzeigen</span><span class="en">Show map</span><span class="ru">Показать карту</span></button>
+          <p><span class="de">Die Karte wird erst nach dem Klick von Google Maps geladen.</span><span class="en">The map is only loaded from Google Maps after you click.</span><span class="ru">Карта загружается из Google Maps только после клика.</span></p>
         </div>
       </div>
     </div>
@@ -632,24 +638,24 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
 <section id="kontakt" aria-labelledby="k-h">
   <div class="wrap contact">
     <div>
-      <h2 id="k-h" style="margin-bottom:30px"><span class="de">Kontakt</span><span class="en">Contact</span></h2>
+      <h2 id="k-h" style="margin-bottom:30px"><span class="de">Kontakt</span><span class="en">Contact</span><span class="ru">Контакты</span></h2>
       <div class="cblock">
-        <div><b><span class="de">Telefon</span><span class="en">Phone</span></b><a href="tel:+41712211070">071 221 10 70</a></div>
-        <div><b>E-Mail</b><a href="mailto:frauenarztpraxis.filin@hin.ch" style="font-size:1.12rem;overflow-wrap:anywhere">frauenarztpraxis.filin@hin.ch</a></div>
-        <div><b><span class="de">Sprechstunden</span><span class="en">Consulting hours</span></b><p><span class="de">Montag bis Freitag, 8–17 Uhr</span><span class="en">Monday to Friday, 8 am–5 pm</span></p></div>
-        <div><b><span class="de">Adresse</span><span class="en">Address</span></b><p>Schuppisstrasse 10<br>9016 St. Gallen</p></div>
+        <div><b><span class="de">Telefon</span><span class="en">Phone</span><span class="ru">Телефон</span></b><a href="tel:+41712211070">071 221 10 70</a></div>
+        <div><b><span class="de">E-Mail</span><span class="en">Email</span><span class="ru">E-mail</span></b><a href="mailto:frauenarztpraxis.filin@hin.ch" style="font-size:1.12rem;overflow-wrap:anywhere">frauenarztpraxis.filin@hin.ch</a></div>
+        <div><b><span class="de">Sprechstunden</span><span class="en">Consulting hours</span><span class="ru">Часы приёма</span></b><p><span class="de">Montag bis Freitag, 8–17 Uhr</span><span class="en">Monday to Friday, 8 am–5 pm</span><span class="ru">С понедельника по пятницу, 8–17 ч</span></p></div>
+        <div><b><span class="de">Adresse</span><span class="en">Address</span><span class="ru">Адрес</span></b><p>Schuppisstrasse 10<br>9016 St. Gallen</p></div>
       </div>
     </div>
     <form id="cform" novalidate>
-      <label><span><span class="de">Vorname</span><span class="en">First name</span></span><input name="vorname" autocomplete="given-name" required></label>
-      <label><span><span class="de">Name</span><span class="en">Last name</span></span><input name="name" autocomplete="family-name" required></label>
+      <label><span><span class="de">Vorname</span><span class="en">First name</span><span class="ru">Имя</span></span><input name="vorname" autocomplete="given-name" required></label>
+      <label><span><span class="de">Name</span><span class="en">Last name</span><span class="ru">Фамилия</span></span><input name="name" autocomplete="family-name" required></label>
       <label><span>E-Mail</span><input type="email" name="email" autocomplete="email" required></label>
-      <label><span><span class="de">Telefon</span><span class="en">Phone</span></span><input type="tel" name="tel" autocomplete="tel"></label>
-      <label class="full"><span><span class="de">Ihre Nachricht</span><span class="en">Your message</span></span><textarea name="msg" required></textarea></label>
-      <p class="form-note"><span class="de">Für Termine: telefonisch oder online. Das Formular ist für Fragen ausserhalb der Sprechstunden.</span><span class="en">For appointments: by phone or online. The form is for questions outside consulting hours.</span></p>
+      <label><span><span class="de">Telefon</span><span class="en">Phone</span><span class="ru">Телефон</span></span><input type="tel" name="tel" autocomplete="tel"></label>
+      <label class="full"><span><span class="de">Ihre Nachricht</span><span class="en">Your message</span><span class="ru">Ваше сообщение</span></span><textarea name="msg" required></textarea></label>
+      <p class="form-note"><span class="de">Für Termine: telefonisch oder online. Das Formular ist für Fragen ausserhalb der Sprechstunden.</span><span class="en">For appointments: by phone or online. The form is for questions outside consulting hours.</span><span class="ru">Для записи: по телефону или онлайн. Форма — для вопросов вне часов приёма.</span></p>
       <div class="form-row">
-        <button class="btn btn-main" type="submit"><span class="de">Nachricht senden</span><span class="en">Send message</span></button>
-        <span class="form-ok" id="form-ok" role="status" hidden><span class="de">Im Entwurf ist das Senden noch nicht aktiv.</span><span class="en">Sending is not active in the draft yet.</span></span>
+        <button class="btn btn-main" type="submit"><span class="de">Nachricht senden</span><span class="en">Send message</span><span class="ru">Отправить сообщение</span></button>
+        <span class="form-ok" id="form-ok" role="status" hidden><span class="de">Im Entwurf ist das Senden noch nicht aktiv.</span><span class="en">Sending is not active in the draft yet.</span><span class="ru">В образце отправка пока не работает.</span></span>
       </div>
     </form>
   </div>
@@ -661,26 +667,26 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
   <div class="wrap">
     <div>
       <div class="fm">Dr. med. Svitlana Filin</div>
-      <p><span class="de">Frauenarztpraxis, Gynäkologie und Geburtshilfe</span><span class="en">Gynaecology and obstetrics practice</span><br>Schuppisstrasse 10, 9016 St. Gallen</p>
+      <p><span class="de">Frauenarztpraxis, Gynäkologie und Geburtshilfe</span><span class="en">Gynaecology and obstetrics practice</span><span class="ru">Практика гинекологии и акушерства</span><br>Schuppisstrasse 10, 9016 St. Gallen</p>
     </div>
     <div>
-      <b><span class="de">Kontakt</span><span class="en">Contact</span></b>
+      <b><span class="de">Kontakt</span><span class="en">Contact</span><span class="ru">Контакты</span></b>
       <p><a href="tel:+41712211070">071 221 10 70</a><br><a href="mailto:frauenarztpraxis.filin@hin.ch" style="overflow-wrap:anywhere">frauenarztpraxis.filin@hin.ch</a></p>
     </div>
     <div>
-      <b><span class="de">Sprechstunden</span><span class="en">Consulting hours</span></b>
-      <p><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span></p>
+      <b><span class="de">Sprechstunden</span><span class="en">Consulting hours</span><span class="ru">Часы приёма</span></b>
+      <p><span class="de">Mo–Fr, 8–17 Uhr</span><span class="en">Mon–Fri, 8 am–5 pm</span><span class="ru">Пн–Пт, 8–17 ч</span></p>
     </div>
     <div class="legal">
       <a href="#top">Impressum</a>
-      <a href="#top"><span class="de">Datenschutz</span><span class="en">Privacy</span></a>
-      <span><span class="de">Entwurf: </span><span class="en">Draft: </span><a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a></span>
+      <a href="#top"><span class="de">Datenschutz</span><span class="en">Privacy</span><span class="ru">Конфиденциальность</span></a>
+      <span><span class="de">Entwurf: </span><span class="en">Draft: </span><span class="ru">Образец: </span><a href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a></span>
     </div>
   </div>
 </footer>
 
 <dialog id="tour" aria-label="360°-Rundgang">
-  <div class="stage-bar"><span><span class="de">360°-Rundgang</span><span class="en">360° tour</span></span><div><a href="https://tourmkr.com/F18wcQOeBb" target="_blank" rel="noopener"><span class="de">Im neuen Fenster</span><span class="en">New window</span></a><button type="button" id="tour-close"><span class="de">Schliessen</span><span class="en">Close</span></button></div></div>
+  <div class="stage-bar"><span><span class="de">360°-Rundgang</span><span class="en">360° tour</span><span class="ru">360°-тур</span></span><div><a href="https://tourmkr.com/F18wcQOeBb" target="_blank" rel="noopener"><span class="de">Im neuen Fenster</span><span class="en">New window</span><span class="ru">В новом окне</span></a><button type="button" id="tour-close"><span class="de">Schliessen</span><span class="en">Close</span><span class="ru">Закрыть</span></button></div></div>
   <iframe title="360°-Rundgang durch die Praxis" data-src="https://tourmkr.com/F18wcQOeBb" allow="fullscreen; gyroscope; accelerometer" allowfullscreen></iframe>
 </dialog>
 
@@ -695,13 +701,14 @@ dialog iframe{width:100%;height:calc(100% - 44px);border:0;display:block}
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){dr.classList.add('in');io.disconnect()}},{threshold:.35});io.observe(dr)}else{dr.classList.add('in')}
   function setLang(l){
     root.classList.toggle('en',l==='en');
-    root.lang=l==='en'?'en-GB':'de-CH';
+    root.classList.toggle('ru',l==='ru');
+    root.lang=l==='en'?'en-GB':(l==='ru'?'ru':'de-CH');
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false')});
     try{localStorage.setItem('filin-lang',l)}catch(e){}
   }
   var q=new URLSearchParams(location.search).get('lang');
   var saved=null;try{saved=localStorage.getItem('filin-lang')}catch(e){}
-  setLang(q==='en'||q==='de'?q:(saved||'de'));
+  setLang(q==='en'||q==='de'||q==='ru'?q:(saved==='en'||saved==='ru'?saved:'de'));
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
 
   var hdr=document.getElementById('hdr'),last=scrollY;

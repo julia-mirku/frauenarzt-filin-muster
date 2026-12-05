@@ -63,7 +63,6 @@ html.en .de,html.ru .de,html.uk .de{display:none!important}
 .nav{display:flex;gap:4px}
 .nav a{white-space:nowrap;font-size:15px;font-weight:500;color:var(--ink-2);text-decoration:none;padding:8px 10px;border-radius:var(--r);transition:background-color .2s,color .2s}
 .nav a:hover{background:var(--paper-2);color:var(--ink)}
-.lang-m{display:none}
 .lang{display:flex;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;flex:none}
 .lang button{font:500 13px/1 var(--font-body);color:var(--muted);background:transparent;border:0;padding:0 8px;min-width:44px;min-height:44px;cursor:pointer;transition:background-color .2s,color .2s}
 .lang button:hover{color:var(--ink);background:var(--paper-2)}
@@ -306,6 +305,7 @@ footer .legal a,footer .legal button{display:inline-flex;align-items:center;min-
 .form-note a{color:var(--ink)}
 .form-note .linkbtn{display:block;width:max-content;padding:6px 0 12px;margin-top:2px}
 .mbar{display:none}
+.lang.lang-m{display:none}
 
 /* dialog */
 dialog{border:0;padding:0;width:min(1200px,94vw);height:min(780px,88vh);border-radius:var(--r);background:#0f1a20;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
@@ -412,7 +412,7 @@ p,li,blockquote,.lead,.geb-q,.head p,.fact p,.route p{text-wrap:pretty}
   #team{padding:0 0 52px}
   .wrap{padding:0 16px}
   .hdr > .wrap > .lang{display:none}
-  .nav.open .lang-m{display:flex;margin-top:14px;align-self:flex-start}
+  .nav.open .lang.lang-m{display:flex;margin-top:14px;align-self:flex-start}
   .nav.open .lang-m button{font-size:14px;padding:0 12px}
   .geb-photos{grid-template-columns:repeat(2,minmax(0,1fr))}
   .geb-photos figure:first-child{display:none}
